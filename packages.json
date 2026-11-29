@@ -93,7 +93,7 @@
     "type": "module_skin",
     "title": "심플스트랩 회원 스킨",
     "author": "코미 (윈컴이)",
-    "repo": "wincomi/xe-simplestrap",
+    "repo": "YJSoft/xe-simplestrap",
     "source_path": "modules/member/skins/simplestrap",
     "license": "GPL-2.0",
     "description": "로그인, 회원 가입, 회원 정보 화면에 Bootstrap 3 스타일을 적용합니다. 심플스트랩 레이아웃과 함께 사용할 수 있습니다.",
@@ -112,7 +112,20 @@
         "sha256": "b0771b5e45bfe579733cf59605487d61f2fb2b1a4145f8e20908abbf1438a6ce",
         "tree": "5e28dbf0c977ae7cd7c3fbf4aab3aacc88a9c6eb61ee3b930b57ca4c5c3e3f52",
         "withdrawn": false,
-        "notes": "원본 저장소에서 이 구성요소와 GPLv2 라이선스 파일을 분리해 배포합니다."
+        "notes": "원본 저장소에서 이 구성요소와 GPLv2 라이선스 파일을 분리해 배포합니다.",
+        "source_repo": "wincomi/xe-simplestrap"
+      },
+      {
+        "version": "2.0.1",
+        "revision": "2c06f2d301dbea073b26fbb471f817783cf36d5c",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.11.0",
+        "withdrawn": false,
+        "notes": "PHP 8에서 아이디·비밀번호 찾기 화면과 회원정보의 가입일·최근 로그인 표시 오류를 수정했습니다.",
+        "size": 32368,
+        "sha256": "c7614aa7f86e9fed8b1f364de5e2d8d323e4df1943411ae89fea052f7798986a",
+        "tree": "d5f8c698fb386f67b86f75f07cbcae9fbfe340dff6882cf8ee0d85214acd768e"
       }
     ]
   },
@@ -639,6 +652,18 @@
         "size": 13707,
         "sha256": "02a61a3e21dedb163ca5aaf99b983483697f51c8b496f21cabd7621ad74f1b0a",
         "tree": "99329a4135680ac41cc652bb74059456586db7ad498b3077bee7e55fbb8a03df"
+      },
+      {
+        "version": "1.0.1",
+        "revision": "870605bb71f4255d39ec9fced551ea4025c00cd2",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "휴대폰 화면 너비에 맞게 viewport를 설정합니다. 헤더에 이미 등록한 viewport 설정은 그대로 사용합니다.",
+        "size": 14026,
+        "sha256": "8d136b72521856fd7050b3c4097ff9b4c222094aac99f1196194a96e2a7fa5ad",
+        "tree": "72140cc359a9b550cf7055f8b72fcd45bc6d5933155f2f56a71726b19f5fa3b7"
       }
     ]
   },
@@ -677,6 +702,18 @@
         "size": 28800,
         "sha256": "c2b0cae612a27efd04c1441605cc1a56100b110435d56ab54807282fbf4543dc",
         "tree": "bcde23da6bf9868398ac0b132489d2efbb575ad9cebb5e1a345f0814721eb048"
+      },
+      {
+        "version": "1.0.2",
+        "revision": "870605bb71f4255d39ec9fced551ea4025c00cd2",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "댓글 목록의 기호와 링크 색상을 바로잡고 좁은 화면에서도 검색 대상 ‘제목+내용’이 모두 보이도록 조정했습니다.",
+        "size": 28848,
+        "sha256": "1d6605192a7d21f2c5412d9b58613eb7cb1c5ca7ac56436dc0054594296d765d",
+        "tree": "37d78704efe4418b65dbede03e7d142bf6e0b4f2564da3e512ee8acf866d1ec5"
       }
     ]
   },
@@ -703,6 +740,18 @@
         "size": 39536,
         "sha256": "eb523c6e05fb1839f0d066283e693a444424c057452f124cef1640d720434905",
         "tree": "5a2465fe4722d35272422a9b7a76c986f962433ecadd5ffdc31a144eb1f60c89"
+      },
+      {
+        "version": "1.0.1",
+        "revision": "870605bb71f4255d39ec9fced551ea4025c00cd2",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "PHP 8에서 아이디·비밀번호 찾기 화면을 여는 중 발생하던 오류를 수정하고 공통 스타일을 갱신했습니다.",
+        "size": 39580,
+        "sha256": "2d01f65e65e8386a4334949688d4027fffe9a305a137767f9473d05b199969ea",
+        "tree": "ec96ff15940617e499b476cf23672ef78657c48cc14f4919c82cef58ba383982"
       }
     ]
   },
@@ -729,6 +778,18 @@
         "size": 25329,
         "sha256": "04a78773e2aba6809ff6357021d80599529389aec35de22b54b1c6e19f7b9d58",
         "tree": "b6dce023e714263b4506b4c89232cfb2d8e8c459570fe0fd4fafdeaeedc71d1c"
+      },
+      {
+        "version": "1.0.1",
+        "revision": "870605bb71f4255d39ec9fced551ea4025c00cd2",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "함께 설치한 게시판에서 댓글과 검색창이 올바르게 표시되도록 테마 공통 스타일을 갱신했습니다.",
+        "size": 25375,
+        "sha256": "6d4afeb431c5cd7ea4ea20e303ec7a718be89bd855d2eeec352bd8b94b7df2eb",
+        "tree": "6d2d0f7d4d7a92a408edbd16c63f8bb5186c5da9a435438e123363638bfb8d85"
       }
     ]
   },
@@ -760,6 +821,18 @@
         "size": 13581,
         "sha256": "532a5efcb1351bffd81c922ceff74336ccb4c372c66798e05c6791eadcd14bb2",
         "tree": "82a0d08681248c200e06d221dc620d4a2bbc03fae6b31f5ab9a3bab2c0d0ac20"
+      },
+      {
+        "version": "1.0.1",
+        "revision": "4c85ab71de2a02f79bf8f7e754d584b37bbf9e97",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "휴대폰 화면 너비에 맞게 viewport를 설정합니다. 헤더에 이미 등록한 viewport 설정은 그대로 사용합니다.",
+        "size": 13898,
+        "sha256": "888ef3dad45eaa4b39f0767af6431ea8aeb2034bf6f391bc846f9207eac4aa2c",
+        "tree": "f29ea7a0c2d36eec7a9c81c26e9dab7d7a3d4a7e19cda1bea3961881514e58a3"
       }
     ]
   },
@@ -798,6 +871,18 @@
         "size": 28579,
         "sha256": "372fa16f551927bd0b675ae2ef97080a49e1835a9b1c1a9b6e206e699461de82",
         "tree": "201461f5ba93007662e18c1a984e1a1a66373b8e494199b19c2b1ff4f516ae11"
+      },
+      {
+        "version": "1.0.2",
+        "revision": "4c85ab71de2a02f79bf8f7e754d584b37bbf9e97",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "댓글 목록의 기호와 링크 색상을 바로잡고 좁은 화면에서도 검색 대상 ‘제목+내용’이 모두 보이도록 조정했습니다.",
+        "size": 28625,
+        "sha256": "e490234aacc705cd1440e94afb3ffde6e4b558f6aaa18d5dcb5c3920e737fcc4",
+        "tree": "12c78a6006bb10a918bb70d5b0f16a275c88cc4addf0c7c306f1d8d7f2cf9cf7"
       }
     ]
   },
@@ -824,6 +909,18 @@
         "size": 39495,
         "sha256": "0845bc0f8ad70ee8828210a3503fd4e2a168c60cc36b3aa539f99b9797e508f8",
         "tree": "0caf8cf0a2428353f64b4bcb25f873d314a58b30de391a250467e3c781d8ff7e"
+      },
+      {
+        "version": "1.0.1",
+        "revision": "4c85ab71de2a02f79bf8f7e754d584b37bbf9e97",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "PHP 8에서 아이디·비밀번호 찾기 화면을 여는 중 발생하던 오류를 수정하고 공통 스타일을 갱신했습니다.",
+        "size": 39539,
+        "sha256": "a676aaf35ca9c1d676d8874e8a4f49d6507fd651a0b2a9133559399a139ac245",
+        "tree": "bccb98687d318f029a529af1770a504e0525d7d8476d5af011bdfcb60bb135cb"
       }
     ]
   },
@@ -850,6 +947,18 @@
         "size": 25247,
         "sha256": "de9cf82541e1b06761601369975fa2646316f696d76feadbf64e0148a296e7ad",
         "tree": "dac9c43d85d5fb0464209a6de2808818a33faf84805285f0b2b79f56de28ea87"
+      },
+      {
+        "version": "1.0.1",
+        "revision": "4c85ab71de2a02f79bf8f7e754d584b37bbf9e97",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "함께 설치한 게시판에서 댓글과 검색창이 올바르게 표시되도록 테마 공통 스타일을 갱신했습니다.",
+        "size": 25293,
+        "sha256": "e7e9f2d90e27a45c0d2fe33063053525aa67a77b331faa6d47e458a71486b2e9",
+        "tree": "5fd6289bcaa30b54e9fec295f74cc1f4ba895ec9e592a7a0ccac3d5dd672407b"
       }
     ]
   },
@@ -881,6 +990,18 @@
         "size": 13752,
         "sha256": "5163946d991fb69c248c226c2bd75c4cc14cb4dec9708351dd418b9900cd1f1e",
         "tree": "6920aa44094b754c7771e0b54f119d5c01386df4ea9ff1cedf271f5da1b11da0"
+      },
+      {
+        "version": "1.0.1",
+        "revision": "b69ef3178980cef6e245eecd01673e9c4d52a2c6",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "휴대폰 화면 너비에 맞게 viewport를 설정합니다. 헤더에 이미 등록한 viewport 설정은 그대로 사용합니다.",
+        "size": 14072,
+        "sha256": "1df655e726180fa5a8e3368cf3f4347abb1c826d4d8c7fafbae2e6675bfa3eaf",
+        "tree": "1fcc3f39e98ae344acc33ad974473ed133fb465d622a036b6fad363749f78a05"
       }
     ]
   },
@@ -919,6 +1040,18 @@
         "size": 28955,
         "sha256": "21ea37531b313e1a1d752754beca440e7db7d40441773d6f913953bb1126f83c",
         "tree": "93e87712e50379b7d1987bcf7436f35bb88b2b1cc21f7d8540f627ff4300f0dc"
+      },
+      {
+        "version": "1.0.2",
+        "revision": "b69ef3178980cef6e245eecd01673e9c4d52a2c6",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "댓글 목록의 기호와 링크 색상을 바로잡고 좁은 화면에서도 검색 대상 ‘제목+내용’이 모두 보이도록 조정했습니다.",
+        "size": 29003,
+        "sha256": "fc7ba9bacb4a2fa9bad473571ef9602c57e057911e600866db11439ba833a060",
+        "tree": "2579ec1dab8565356c6c96323473555b4883f0c45e250bc6f93cdfc33e5161bb"
       }
     ]
   },
@@ -945,6 +1078,18 @@
         "size": 40106,
         "sha256": "afb82f6cd2b21176cd3ae706cc995f0ed16ceb07e531c2f840e4d6c0e9c49fac",
         "tree": "626ef57b0929b6e0801e91cf1e07114bf82f1ed7b55dae06c46c76131e665d06"
+      },
+      {
+        "version": "1.0.1",
+        "revision": "b69ef3178980cef6e245eecd01673e9c4d52a2c6",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "PHP 8에서 아이디·비밀번호 찾기 화면을 여는 중 발생하던 오류를 수정하고 공통 스타일을 갱신했습니다.",
+        "size": 40152,
+        "sha256": "f6a0af60608423b4a61c6ffc7428621d4854351074332f82f6f8c46d3163201f",
+        "tree": "2626c76f5c0f413b6b30732adab62e97f86994f74da33b38647f6b37f83fbe23"
       }
     ]
   },
@@ -971,6 +1116,18 @@
         "size": 25600,
         "sha256": "bed462d7f1c4e95b886d530c22dc47939e188e71385052110583a8f66375bdac",
         "tree": "02ddf2fe7d37941e5d62480c4c86f346fd0f236d0e29196a07cef53cc858b3bb"
+      },
+      {
+        "version": "1.0.1",
+        "revision": "b69ef3178980cef6e245eecd01673e9c4d52a2c6",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "함께 설치한 게시판에서 댓글과 검색창이 올바르게 표시되도록 테마 공통 스타일을 갱신했습니다.",
+        "size": 25648,
+        "sha256": "d8dc028a6da8092142b041d25897afac8e6b3abc4120c565206fee8a175992ea",
+        "tree": "ae07ecbb70e7a2ff28bcf906872ea677ddc36dc0bb0d0086164180357e989d5a"
       }
     ]
   },
@@ -1002,6 +1159,18 @@
         "size": 13829,
         "sha256": "99a4fc4a38b95d29fc09af86a725d480e1617e6a7e2ae7b49883b8614747645e",
         "tree": "178f0b449ff943a137463ccb22554f195f3a99cb26a35aa445c55a067bd9948d"
+      },
+      {
+        "version": "1.0.1",
+        "revision": "f73c705e889a7f7beca7c337751c29c579983333",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "휴대폰 화면 너비에 맞게 viewport를 설정합니다. 헤더에 이미 등록한 viewport 설정은 그대로 사용합니다.",
+        "size": 14150,
+        "sha256": "eaf8bc53d9e082a4d4541c0218c52886711ca74406b1327aca377dee24e396e2",
+        "tree": "62bfc48fbef8b19ab64e1f554120711a5cb09e16ad9fcee644dc09f12442ff57"
       }
     ]
   },
@@ -1040,6 +1209,18 @@
         "size": 29019,
         "sha256": "7aa26ccdd938bcd8088bdd166d9865ee0ba9cdc5d55432c5c9048d1574351cce",
         "tree": "fd1db996072e2b9ea823657f25f4b0ffdabeb34f0e5a9e9a900e088056e0ff73"
+      },
+      {
+        "version": "1.0.2",
+        "revision": "f73c705e889a7f7beca7c337751c29c579983333",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "댓글 목록의 기호와 링크 색상을 바로잡고 좁은 화면에서도 검색 대상 ‘제목+내용’이 모두 보이도록 조정했습니다.",
+        "size": 29064,
+        "sha256": "503abaf7d7b9fe4cf8c6b897abb25d20a66219cf4a534f3af063b14afd23c9db",
+        "tree": "a63fb4b1de3653c8318df1ed84a30d6929f21eeb9751142ff51a201a2ba63838"
       }
     ]
   },
@@ -1066,6 +1247,18 @@
         "size": 40176,
         "sha256": "7eeae6b1950a5b0c61a2439e4704eb4fa279966ba975365b945e8177d62d8352",
         "tree": "ba9737d8f40178a4b14c4bfba0193a6c04ef3acdf2686c94bca72d4f78c27eac"
+      },
+      {
+        "version": "1.0.1",
+        "revision": "f73c705e889a7f7beca7c337751c29c579983333",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "PHP 8에서 아이디·비밀번호 찾기 화면을 여는 중 발생하던 오류를 수정하고 공통 스타일을 갱신했습니다.",
+        "size": 40223,
+        "sha256": "1c5e6d7fe69eb742b6cc5e12ce35d55248439d21e3ae1dc20fa935b9ad9c9d02",
+        "tree": "574eedd403ce7668058f1311a82f86481faefa602947cabfda60bfab4c845512"
       }
     ]
   },
@@ -1092,6 +1285,18 @@
         "size": 25681,
         "sha256": "cc6bae203d43ea185dd0c8901fe812f410f90babb49ac765d70495cda44195ef",
         "tree": "56b310ffb32bea35634a899a58a170f0dabc8f2febf8f3ddb72759a1162db7cc"
+      },
+      {
+        "version": "1.0.1",
+        "revision": "f73c705e889a7f7beca7c337751c29c579983333",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "함께 설치한 게시판에서 댓글과 검색창이 올바르게 표시되도록 테마 공통 스타일을 갱신했습니다.",
+        "size": 25731,
+        "sha256": "e5382453c08713ce9657c9e191ed39da3d5612498e50f97ca360670552d01f18",
+        "tree": "3d0ca0106a64f74e2e2aab9146ca38f00c9dbe993a89f2810caaa49826e9c394"
       }
     ]
   },
@@ -1123,6 +1328,18 @@
         "size": 13669,
         "sha256": "cf7dae3e05d353f14494028dbc21bfe1e86d6a799844528b82558c8f68184af6",
         "tree": "182f3be019c346043f4bc737da273783733e4476115611ec794d65230f88e374"
+      },
+      {
+        "version": "1.0.1",
+        "revision": "af96f851337abcd8eba0ee79f2d74540a5aff286",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "휴대폰 화면 너비에 맞게 viewport를 설정합니다. 헤더에 이미 등록한 viewport 설정은 그대로 사용합니다.",
+        "size": 13982,
+        "sha256": "5130f4aba024dc0b5bf1bb3e6858bcded456c5c68f8d50be550fe73cfe1fa26d",
+        "tree": "dfc121b9cdbb17c5099b0e04ba3040544b5ff7c2bfadada643fe7fc9130594e0"
       }
     ]
   },
@@ -1161,6 +1378,18 @@
         "size": 29041,
         "sha256": "26443547da5934ef63e6d27118fdc54cc57848168a7f143db41b6f0b57860df3",
         "tree": "ccc556e20fa244c0205551ed8dafc51cb59b76a1d653dfc36255aaa29d898921"
+      },
+      {
+        "version": "1.0.2",
+        "revision": "af96f851337abcd8eba0ee79f2d74540a5aff286",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "댓글 목록의 기호와 링크 색상을 바로잡고 좁은 화면에서도 검색 대상 ‘제목+내용’이 모두 보이도록 조정했습니다.",
+        "size": 29084,
+        "sha256": "9187efaa6c8c959d28bdae921ce5ecd8757f3a023eec23810fef5cc4f9995e8a",
+        "tree": "1bbd6d5e9c192cdeac9c34be9cb4e1a678ce1d4edc53b18be803935d528bc33e"
       }
     ]
   },
@@ -1187,6 +1416,18 @@
         "size": 39952,
         "sha256": "c007a1ec2009305c6936139084d3541ccde597a0b62558f528581e826a4b6d55",
         "tree": "a39450e671d8c5680c0ac262f6cb93966d9d03d34d1a6b730cca82b71db5b93f"
+      },
+      {
+        "version": "1.0.1",
+        "revision": "af96f851337abcd8eba0ee79f2d74540a5aff286",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "PHP 8에서 아이디·비밀번호 찾기 화면을 여는 중 발생하던 오류를 수정하고 공통 스타일을 갱신했습니다.",
+        "size": 39993,
+        "sha256": "e745c707fa4cb801fb22d762cc3f5ed258dc408ab65a841d813f38602f613209",
+        "tree": "f08ab2247cd2ac74f9b251090980a6ed78ef25bd05feb9285e7fe22315b75239"
       }
     ]
   },
@@ -1213,6 +1454,18 @@
         "size": 25494,
         "sha256": "1eda6e98c6b24a4d04b743f99d57abd911d8c6afce4d54027af9a3d744708913",
         "tree": "5b7a35f26aeb43f37eaa0f316fb57d51c33ca42b65ce29b631444325a628730a"
+      },
+      {
+        "version": "1.0.1",
+        "revision": "af96f851337abcd8eba0ee79f2d74540a5aff286",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "함께 설치한 게시판에서 댓글과 검색창이 올바르게 표시되도록 테마 공통 스타일을 갱신했습니다.",
+        "size": 25537,
+        "sha256": "c1ea8cc264b9cf4e3cfc2ed6ebc608a39ea0a9b44a284382891b2bf695c4698c",
+        "tree": "3397dc9909ef78dbfc98f8e8a46951f669a3c534e8b7449a5be1a6150f726771"
       }
     ]
   }

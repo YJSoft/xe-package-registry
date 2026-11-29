@@ -17,6 +17,7 @@ from catalogue import SITE, render
 
 HERE = Path(__file__).resolve().parent
 LIMIT = 32 * 1024 * 1024
+REPOSITORY = re.compile(r'[A-Za-z0-9_-]+/[A-Za-z0-9_-]+')
 ENTRYPOINTS = {'module': '{id}.class.php', 'widget': '{id}.class.php', 'addon': '{id}.addon.php', 'layout': 'layout.html', 'mobile_layout': 'layout.html'}
 RESERVED = {
     'module': 'addon admin adminlogging autoinstall board comment communication counter document editor file importer install integration_search krzip layout member menu message module packageinstaller page point poll rss seo session spamfilter tag trash widget',
@@ -125,11 +126,16 @@ def check_history(old, packages):
     current = {p['id']: p for p in packages}
     for before in old:
         after = current.get(before['id'])
-        require(after and before['repo'] == after['repo'] and before.get('type', 'module') == after['type'] and before.get('source_path') == after.get('source_path'), 'registered package identity changed')
+        require(after and before.get('type', 'module') == after['type']
+                and before.get('source_path') == after.get('source_path')
+                and (before['repo'] == after['repo'] or before.get('source_path')),
+                'registered package identity changed')
         versions = {r['version']: r for r in after['releases']}
         for r in before['releases']:
             new = versions.get(r['version'])
             require(new and all(new[k] == r[k] for k in ('revision','size','sha256','tree')), 'published artifact changed or disappeared')
+            require(r.get('source_repo', before['repo']) == new.get('source_repo', after['repo']),
+                    'published release source changed')
 
 
 def validate_dependencies(packages):
@@ -165,9 +171,11 @@ def build(output, key, baseline):
         name = p['id']
         install_path(p)
         require(re.fullmatch(r'[a-z][a-z0-9_]{0,63}', name) and name not in summaries, 'invalid or duplicate module id')
-        require(re.fullmatch(r'[A-Za-z0-9_-]+/[A-Za-z0-9_-]+', p['repo']), 'invalid repository')
+        require(REPOSITORY.fullmatch(p['repo']), 'invalid repository')
         versions = set()
         for r in p['releases']:
+            if 'source_repo' in r:
+                require(p.get('source_path') and REPOSITORY.fullmatch(r['source_repo']), 'invalid component release repository')
             require(re.fullmatch(r'[0-9a-f]{40}', r['revision']) and 0 < r['size'] <= LIMIT, 'invalid revision or size')
             require(r['version'] not in versions and isinstance(r['withdrawn'], bool), 'duplicate or invalid release')
             versions.add(r['version'])

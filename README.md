@@ -14,6 +14,8 @@ PR에서 `python3 publish.py /tmp/xe-registry-preview` 검사를 실행합니다
 
 심플스트랩은 원본의 GPLv2 변경 커밋 `1cdcdab80d467b071e6cda8af869ff76b4fe132d`를 기준으로 분리했습니다. 각 ZIP은 XE 설치 폴더에서 바로 풀 수 있도록 원래의 하위 경로를 유지하며, 해당 구성요소의 소스와 원본 LICENSE를 함께 제공합니다. 같은 커밋이 있는 로컬 저장소에서 `python3 pack_component.py /path/to/xe-simplestrap simplestrap 3.0 layout.zip`으로 등록된 ZIP을 재현할 수 있습니다. [원본 저장소](https://github.com/wincomi/xe-simplestrap)
 
+심플스트랩 회원 스킨 2.0.1부터는 YJSoft 포크에서 PHP 호환성을 수정해 배포합니다. 기존 2.0 배포본의 원본 저장소는 해당 버전의 `source_repo`에 기록합니다. [회원 스킨 포크](https://github.com/YJSoft/xe-simplestrap)
+
 자료별 PNG는 `thumbnails/`에 두고 `packages.json`의 `thumbnail`에 파일명을 등록합니다. 초기 섬네일은 XE에 포함된 XEIcon 글리프와 단색 배경으로 만들었습니다. [XEIcon](https://github.com/xpressengine/XEIcon)
 
 스킨과 구성요소 ZIP을 지원하는 클라이언트는 `v1/index-v2.json`을 읽습니다. `v1/index.json`은 기존 클라이언트가 설치할 수 있는 자료를 계속 제공합니다.
