@@ -7,7 +7,7 @@ SITE = Path(__file__).resolve().parent / 'site'
 GROUPS = (
     ('modules', '모듈', ('module',)),
     ('layouts', '레이아웃', ('layout', 'mobile_layout')),
-    ('skins', '스킨과 스타일', ('module_skin', 'mobile_module_skin', 'widget_skin', 'editor_style')),
+    ('skins', '스킨과 스타일', ('module_skin', 'mobile_module_skin', 'widget_skin', 'editor_style', 'editor_skin')),
     ('widgets', '위젯', ('widget',)),
     ('addons', '애드온', ('addon',)),
 )
@@ -30,8 +30,11 @@ def package_row(package, by_id):
     required = '<div class="requirements"><strong>함께 설치할 자료</strong><ul>' + ''.join(
         f'<li>{link}</li>' for link in dependencies) + '</ul></div>' if dependencies else ''
     description = f'<p>{escape(package["description"])}</p>' if package.get('description') else ''
+    source = 'https://github.com/' + package['repo']
+    if package['type'] == 'editor_skin':
+        source += '/tree/' + package['releases'][-1]['revision']
     return f'''<li class="entry" id="{name}">
-      {thumb}<div class="details"><h3><a href="https://github.com/{escape(package['repo'])}">{title}</a></h3>
+      {thumb}<div class="details"><h3><a href="{escape(source)}">{title}</a></h3>
       {description}<div class="meta"><span>{escape(package['author'])}</span><span>{escape(package['license'])}</span></div>{required}</div>
       <div class="downloads">{''.join(downloads) or '현재 내려받을 수 있는 버전이 없습니다.'}</div>
     </li>'''

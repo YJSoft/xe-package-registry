@@ -25,3 +25,5 @@ PR에서 `python3 publish.py /tmp/xe-registry-preview` 검사를 실행합니다
 XE Patches 레이아웃과 게시판·회원·커뮤니케이션 스킨은 PC용과 모바일용 설치 경로가 달라 각각 등록했습니다. 모바일 자료를 선택하면 해당 PC 자료도 함께 설치됩니다. 커뮤니케이션 스킨은 회원 스킨을 사용하며 세 스킨 모두 PC 레이아웃의 스타일을 사용합니다. 각 ZIP에는 원본 LICENSE와 NOTICE가 들어 있습니다.
 
 XE 계정 OAuth 로그인은 Composer 2.8.8로 원본 커밋의 `composer.lock`을 설치해 라이브러리도 함께 배포합니다. ZIP은 `python3 pack_component.py /path/to/xe-module-xepatchauth xepatchauth 1.0.0 xepatchauth.zip`으로 재현할 수 있습니다. 고정된 JWT 라이브러리의 PHP 요구 버전은 8.4~8.6입니다. 서버 설정과 개인키는 운영자가 따로 준비합니다. [원본 설치 안내](https://github.com/YJSoft/xe-module-xepatchauth#설치)
+
+에디터 스킨은 `v1/index-v4.json`에 게시하며 `modules/editor/skins/` 아래에 설치합니다. 기존 클라이언트는 계속 해당 버전의 목록을 사용합니다.

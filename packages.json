@@ -560,5 +560,55 @@
         "tree": "9ae91a22b31977763915ddc82193d2ce718a135869cfeb5edd0f8d7ccd0f5c2e"
       }
     ]
+  },
+  {
+    "id": "editor_skin_ckeditor5",
+    "type": "editor_skin",
+    "title": "CKEditor 5 (XE 포팅본)",
+    "author": "YJSoft",
+    "repo": "YJSoft/rx-editor-ckeditor5",
+    "license": "GPL-2.0-or-later",
+    "description": "XE 게시글과 댓글에 사용하는 CKEditor 5 에디터 스킨입니다. 빌드된 에디터와 한국어·일본어 UI를 포함합니다.",
+    "thumbnail": "editor_skin_ckeditor5.png",
+    "upgrade_from": {},
+    "releases": [
+      {
+        "version": "0.1.5",
+        "revision": "a0be21dab8cf816c1db3f8ee2b7a8fa5964250b7",
+        "snapshot": true,
+        "php": "5.3.0",
+        "core": "1.11.33",
+        "size": 442418,
+        "sha256": "1c990169f2b307204af4f1f9fac5f27575abfb22ab29f0521993bd4bb7e65c11",
+        "tree": "8e77116fe40b4be2a462fc85317d2679297cb599dc32c1a20245d99035a32f98",
+        "withdrawn": false,
+        "notes": "CKEditor 5 49.1.0 번들을 포함합니다. XE v1 템플릿과 첨부파일·임시저장 기능에 맞춘 첫 XE 포팅본입니다."
+      }
+    ]
+  },
+  {
+    "id": "editor_skin_tinymce8",
+    "type": "editor_skin",
+    "title": "TinyMCE 8 (XE 포팅본)",
+    "author": "YJSoft",
+    "repo": "YJSoft/rx-editor-tinymce8",
+    "license": "GPL-2.0-or-later",
+    "description": "XE 게시글과 댓글에 사용하는 TinyMCE 8 에디터 스킨입니다. 빌드된 에디터와 한국어·일본어 UI를 포함합니다.",
+    "thumbnail": "editor_skin_tinymce8.png",
+    "upgrade_from": {},
+    "releases": [
+      {
+        "version": "0.1.4",
+        "revision": "14c9735e9659109fcd3ea218079be48b83a0378d",
+        "snapshot": true,
+        "php": "5.3.0",
+        "core": "1.11.33",
+        "size": 2607688,
+        "sha256": "0fd39de83d26a08303f74c524515751d396d4a9521e31d5a0c774298f52a6b40",
+        "tree": "b538759a54fbe36fada7f974a58184a9ee4d954bbca689640fd2f1adb73cf236",
+        "withdrawn": false,
+        "notes": "TinyMCE 8 8.11.0 번들을 포함합니다. XE v1 템플릿과 첨부파일·임시저장 기능에 맞춘 첫 XE 포팅본입니다."
+      }
+    ]
   }
 ]

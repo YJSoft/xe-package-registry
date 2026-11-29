@@ -32,6 +32,7 @@ SKIN_PARENTS = {
     'module_skin': {'modules/board/skins', 'modules/member/skins', 'modules/communication/skins'},
     'mobile_module_skin': {'modules/board/m.skins', 'modules/member/m.skins', 'modules/communication/m.skins'},
     'editor_style': {'modules/editor/styles'},
+    'editor_skin': {'modules/editor/skins'},
     'widget_skin': {'widgets/content/skins'},
 }
 BUILTIN_SKINS = {'default', 'ckeditor_light', 'ckeditor_recommend', 'dreditor', 'xestyle', 'xestyleblack'}
@@ -41,10 +42,14 @@ DIRECTORIES = {'module': 'modules', 'addon': 'addons', 'layout': 'layouts', 'mob
 def install_path(package):
     kind, name = package['type'], package['id']
     if kind in SKIN_PARENTS:
-        parent, _, folder = package.get('source_path', '').rpartition('/')
+        path = package.get('source_path', '')
+        if kind == 'editor_skin' and 'source_path' not in package:
+            path = 'modules/editor/skins/' + name[len('editor_skin_'):]
+        parent, _, folder = path.rpartition('/')
         require(parent in SKIN_PARENTS[kind] and re.fullmatch(r'[a-z][a-z0-9_]{0,63}', folder)
-                and folder not in BUILTIN_SKINS and package['source_path'] not in
-                ('modules/board/skins/xedition', 'modules/board/m.skins/simplegray'), 'invalid skin destination')
+                and folder not in BUILTIN_SKINS and path not in
+                ('modules/board/skins/xedition', 'modules/board/m.skins/simplegray',
+                 'modules/editor/skins/ckeditor', 'modules/editor/skins/xpresseditor'), 'invalid skin destination')
         category = {'editor_style': 'style', 'mobile_module_skin': 'mskin'}.get(kind, 'skin')
         require(name == '_'.join([parent.split('/')[1], category, folder]), 'skin identity mismatch')
         return parent + '/' + folder
@@ -95,6 +100,8 @@ def verify_release(package, release, archive):
             entries[path] = '-' if item.is_dir() else digest(z.read(item))
         skin = package['type'] in SKIN_PARENTS
         descriptor = 'skin.xml' if skin else 'conf/info.xml'
+        if package['type'] == 'editor_skin':
+            require('editor.html' in entries, 'missing editor template')
         if not skin:
             require(ENTRYPOINTS[package['type']].format(id=package['id']) in entries, 'missing package entry point')
         info = ET.fromstring(z.read(prefix + descriptor))
@@ -151,6 +158,7 @@ def build(output, key, baseline):
         check_history(json.loads(baseline.read_text()), packages)
     by_id = validate_dependencies(packages)
     summaries = {}
+    v3 = {}
     v2 = {}
     legacy = {}
     for p in packages:
@@ -174,7 +182,9 @@ def build(output, key, baseline):
         location = 'v1/details/' + digest(detail) + '.json'
         atomic_write(output / location, detail)
         summaries[name] = digest(detail)
-        if p['type'] not in ('mobile_module_skin', 'mobile_layout') and not p.get('source_path', '').startswith('modules/board/skins/'):
+        if p['type'] != 'editor_skin':
+            v3[name] = digest(detail)
+        if name in v3 and p['type'] not in ('mobile_module_skin', 'mobile_layout') and not p.get('source_path', '').startswith('modules/board/skins/'):
             v2[name] = digest(detail)
         if name in v2 and 'source_path' not in p and not p.get('requires'):
             legacy[name] = digest(detail)
@@ -185,12 +195,13 @@ def build(output, key, baseline):
             require(image.startswith(b'\x89PNG\r\n\x1a\n') and len(image) <= 512 * 1024, 'invalid PNG thumbnail')
             atomic_write(output / 'v1/thumbnails' / filename, image)
     # Older clients reject an entire index if any package uses an unknown destination.
-    while True:
-        missing = [name for name in v2 if any(dep not in v2 for dep in by_id[name].get('requires', []))]
-        if not missing:
-            break
-        for name in missing:
-            del v2[name]
+    for catalog in (v2, v3):
+        while True:
+            missing = [name for name in catalog if any(dep not in catalog for dep in by_id[name].get('requires', []))]
+            if not missing:
+                break
+            for name in missing:
+                del catalog[name]
     for filename in ('catalog.css', 'logo-light.png', 'logo-dark.png', 'favicon-light.png'):
         atomic_write(output / 'assets' / filename, (SITE / filename).read_bytes())
     atomic_write(output / 'index.html', render(packages, by_id))
@@ -198,7 +209,7 @@ def build(output, key, baseline):
         now = int(time.time())
         public = subprocess.check_output(['openssl','pkey','-in',key,'-pubout'])
         require(public == (HERE / 'registry.pem').read_bytes(), 'signing key mismatch')
-        for schema, filename, catalog in [(1, 'index.json', legacy), (2, 'index-v2.json', v2), (3, 'index-v3.json', summaries)]:
+        for schema, filename, catalog in [(1, 'index.json', legacy), (2, 'index-v2.json', v2), (3, 'index-v3.json', v3), (4, 'index-v4.json', summaries)]:
             payload = serialized(dict(schema=schema, generation=now, issued=now, expires=now + 21 * 86400, packages=catalog))
             sig = subprocess.run(['openssl','dgst','-sha256','-sign',key], input=payload, capture_output=True, check=True).stdout
             atomic_write(output / 'v1' / filename, serialized(dict(payload=base64.b64encode(payload).decode(), signature=base64.b64encode(sig).decode())))
