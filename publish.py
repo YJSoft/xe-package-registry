@@ -17,6 +17,7 @@ from catalogue import SITE, render
 
 HERE = Path(__file__).resolve().parent
 LIMIT = 32 * 1024 * 1024
+CATALOG_SCHEMA = 5
 REPOSITORY = re.compile(r'[A-Za-z0-9_-]+/[A-Za-z0-9_-]+')
 ENTRYPOINTS = {'module': '{id}.class.php', 'widget': '{id}.class.php', 'addon': '{id}.addon.php', 'layout': 'layout.html', 'mobile_layout': 'layout.html'}
 RESERVED = {
@@ -34,7 +35,7 @@ SKIN_PARENTS = {
     'mobile_module_skin': {'modules/board/m.skins', 'modules/member/m.skins', 'modules/communication/m.skins'},
     'editor_style': {'modules/editor/styles'},
     'editor_skin': {'modules/editor/skins'},
-    'widget_skin': {'widgets/content/skins'},
+    'widget_skin': {'widgets/content/skins', 'widgets/login_info/skins', 'widgets/language_select/skins'},
 }
 BUILTIN_SKINS = {'default', 'ckeditor_light', 'ckeditor_recommend', 'dreditor', 'xestyle', 'xestyleblack'}
 DIRECTORIES = {'module': 'modules', 'addon': 'addons', 'layout': 'layouts', 'mobile_layout': 'm.layouts', 'widget': 'widgets'}
@@ -59,9 +60,25 @@ def install_path(package):
         require(match and 'source_path' in package, 'invalid mobile layout identity')
         name = match[1]
     require(kind in DIRECTORIES and name not in RESERVED[kind].split(), 'reserved installation path')
-    target = DIRECTORIES[kind] + '/' + name
+    folder = 'cafeXE' if kind == 'layout' and name == 'cafexe' else name
+    target = DIRECTORIES[kind] + '/' + folder
     require(package.get('source_path', target) == target, 'component source path mismatch')
     return target
+
+
+def first_catalog(package, path):
+    minimum = package.get('min_catalog', 1)
+    require(type(minimum) is int and 1 <= minimum <= CATALOG_SCHEMA, 'invalid minimum catalogue version')
+    kind = package['type']
+    if path == 'layouts/cafeXE' or path.startswith(('widgets/login_info/skins/', 'widgets/language_select/skins/')):
+        return max(minimum, 5)
+    if kind == 'editor_skin':
+        return max(minimum, 4)
+    if kind in ('mobile_layout', 'mobile_module_skin') or path.startswith('modules/board/skins/'):
+        return max(minimum, 3)
+    if 'source_path' in package or package.get('requires'):
+        return max(minimum, 2)
+    return minimum
 
 
 def serialized(obj):
@@ -163,14 +180,11 @@ def build(output, key, baseline):
     if baseline:
         check_history(json.loads(baseline.read_text()), packages)
     by_id = validate_dependencies(packages)
-    summaries = {}
-    v3 = {}
-    v2 = {}
-    legacy = {}
+    catalogs = {v: {} for v in range(1, CATALOG_SCHEMA + 1)}
     for p in packages:
         name = p['id']
-        install_path(p)
-        require(re.fullmatch(r'[a-z][a-z0-9_]{0,63}', name) and name not in summaries, 'invalid or duplicate module id')
+        target = install_path(p)
+        require(re.fullmatch(r'[a-z][a-z0-9_]{0,63}', name) and name not in catalogs[CATALOG_SCHEMA], 'invalid or duplicate module id')
         require(REPOSITORY.fullmatch(p['repo']), 'invalid repository')
         versions = set()
         for r in p['releases']:
@@ -187,15 +201,11 @@ def build(output, key, baseline):
             atomic_write(output / 'v1/files' / (r['sha256'] + '.zip'), archive)
         require(versions, 'empty release list')
         detail = serialized(p)
-        location = 'v1/details/' + digest(detail) + '.json'
+        detail_hash = digest(detail)
+        location = 'v1/details/' + detail_hash + '.json'
         atomic_write(output / location, detail)
-        summaries[name] = digest(detail)
-        if p['type'] != 'editor_skin':
-            v3[name] = digest(detail)
-        if name in v3 and p['type'] not in ('mobile_module_skin', 'mobile_layout') and not p.get('source_path', '').startswith('modules/board/skins/'):
-            v2[name] = digest(detail)
-        if name in v2 and 'source_path' not in p and not p.get('requires'):
-            legacy[name] = digest(detail)
+        for v in range(first_catalog(p, target), CATALOG_SCHEMA + 1):
+            catalogs[v][name] = detail_hash
         if 'thumbnail' in p:
             filename = p['thumbnail']
             require(re.fullmatch(r'[a-z][a-z0-9_-]{0,63}\.png', filename), 'invalid thumbnail filename')
@@ -203,7 +213,7 @@ def build(output, key, baseline):
             require(image.startswith(b'\x89PNG\r\n\x1a\n') and len(image) <= 512 * 1024, 'invalid PNG thumbnail')
             atomic_write(output / 'v1/thumbnails' / filename, image)
     # Older clients reject an entire index if any package uses an unknown destination.
-    for catalog in (v2, v3):
+    for catalog in catalogs.values():
         while True:
             missing = [name for name in catalog if any(dep not in catalog for dep in by_id[name].get('requires', []))]
             if not missing:
@@ -217,7 +227,8 @@ def build(output, key, baseline):
         now = int(time.time())
         public = subprocess.check_output(['openssl','pkey','-in',key,'-pubout'])
         require(public == (HERE / 'registry.pem').read_bytes(), 'signing key mismatch')
-        for schema, filename, catalog in [(1, 'index.json', legacy), (2, 'index-v2.json', v2), (3, 'index-v3.json', v3), (4, 'index-v4.json', summaries)]:
+        for schema, catalog in catalogs.items():
+            filename = 'index.json' if schema == 1 else f'index-v{schema}.json'
             payload = serialized(dict(schema=schema, generation=now, issued=now, expires=now + 21 * 86400, packages=catalog))
             sig = subprocess.run(['openssl','dgst','-sha256','-sign',key], input=payload, capture_output=True, check=True).stdout
             atomic_write(output / 'v1' / filename, serialized(dict(payload=base64.b64encode(payload).decode(), signature=base64.b64encode(sig).decode())))

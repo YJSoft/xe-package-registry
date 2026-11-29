@@ -31,8 +31,11 @@ def package_row(package, by_id):
         f'<li>{link}</li>' for link in dependencies) + '</ul></div>' if dependencies else ''
     description = f'<p>{escape(package["description"])}</p>' if package.get('description') else ''
     source = 'https://github.com/' + package['repo']
-    if package['type'] == 'editor_skin':
-        source += '/tree/' + package['releases'][-1]['revision']
+    release = package['releases'][-1]
+    if release['snapshot'] or package['type'] == 'editor_skin' or 'source_path' in package:
+        source = 'https://github.com/' + release.get('source_repo', package['repo']) + '/tree/' + release['revision']
+        if 'source_path' in package:
+            source += '/' + package['source_path']
     return f'''<li class="entry" id="{name}">
       {thumb}<div class="details"><h3><a href="{escape(source)}">{title}</a></h3>
       {description}<div class="meta"><span>{escape(package['author'])}</span><span>{escape(package['license'])}</span></div>{required}</div>

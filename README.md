@@ -29,3 +29,7 @@ XE Patches 레이아웃과 게시판·회원·커뮤니케이션 스킨은 PC용
 XE 계정 OAuth 로그인은 Composer 2.8.8로 원본 커밋의 `composer.lock`을 설치해 라이브러리도 함께 배포합니다. ZIP은 `python3 pack_component.py /path/to/xe-module-xepatchauth xepatchauth 1.0.0 xepatchauth.zip`으로 재현할 수 있습니다. 고정된 JWT 라이브러리의 PHP 요구 버전은 8.4~8.6입니다. 서버 설정과 개인키는 운영자가 따로 준비합니다. [원본 설치 안내](https://github.com/YJSoft/xe-module-xepatchauth#설치)
 
 에디터 스킨은 `v1/index-v4.json`에 게시하며 `modules/editor/skins/` 아래에 설치합니다. 기존 클라이언트는 계속 해당 버전의 목록을 사용합니다.
+
+카페XE와 업글타일 XE판은 가상사이트 관리와 `v1/index-v5.json`을 지원하는 XE 코어 master에서 설치할 수 있습니다. 카페XE를 선택하면 레이아웃 4종, 위젯 5종, 로그인·언어 선택 위젯 스킨 4종을 함께 설치합니다. 기존 확장 1.0.0 ZIP으로 설치한 원본 파일도 인식합니다. [카페XE 확장 1.0.0](https://github.com/YJSoft/xe-cafe-dependencies/tree/v1.0.0)
+
+자료의 `min_catalog`에는 설치에 필요한 최소 목록 버전을 지정할 수 있습니다. 새 설치 경로와 의존 자료를 모두 지원하는 클라이언트에 해당 자료를 게시합니다.

@@ -1468,5 +1468,483 @@
         "tree": "3397dc9909ef78dbfc98f8e8a46951f669a3c534e8b7449a5be1a6150f726771"
       }
     ]
+  },
+  {
+    "id": "homepage",
+    "type": "module",
+    "title": "카페XE (CafeXE)",
+    "author": "NHN / XpressEngine · XE 패치 YJSoft",
+    "repo": "YJSoft/xe-module-cafe",
+    "license": "LGPL-2.1-or-later (동봉 스킨 GPL)",
+    "description": "한 XE 사이트에서 여러 카페를 분양하고 관리합니다. 설치하면 카페용 레이아웃 4종, 위젯 5종, 위젯 스킨 4종도 함께 설치됩니다.",
+    "thumbnail": "homepage.png",
+    "min_catalog": 5,
+    "requires": [
+      "cafexe",
+      "xe_cafe",
+      "xe_cafe_site",
+      "xe_cafe_hub",
+      "logged_members",
+      "member_group",
+      "navigator",
+      "site_info",
+      "rank_count",
+      "login_info_skin_cafe_site",
+      "login_info_skin_cafe_official",
+      "language_select_skin_cafe_site",
+      "language_select_skin_xe_cafe_language"
+    ],
+    "upgrade_from": {
+      "1dde176d24fb30f127558ea1752da406e00399ec551813a16bab8a51a56ee919": "1.7.0.1"
+    },
+    "releases": [
+      {
+        "version": "1.7.0.2",
+        "revision": "df86e8bcc8de1f218df85a129763aa66f5b300fc",
+        "snapshot": true,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "XE 가상사이트 관리와 PHP 8에 맞춘 1.7.0.2입니다. 가상사이트 관리가 반영된 코어 master에서 설치한 뒤 관리자 화면에서 모듈을 업데이트하고 카페 허브 MID를 설정하세요.",
+        "size": 546256,
+        "sha256": "cbd1790dc968e3ed7db19dd3db174a99ccd582c535402c48fe037f40fbd6096f",
+        "tree": "7e94fadd6e40f22da847ce13322beb1ba2bc8432da23d40bcea950df657cc164"
+      }
+    ]
+  },
+  {
+    "id": "upgletyle",
+    "type": "module",
+    "title": "업글타일 (Upgletyle)",
+    "author": "UPGLE · XE-Textyle 기반 · XE 패치 YJSoft",
+    "repo": "YJSoft/upgletyle",
+    "license": "GPL-2.0 (XE-Textyle 기반 코드 LGPL-2.1-or-later)",
+    "description": "XE 사이트에서 블로그를 개설하고 글과 스킨을 관리합니다. 로컬 블로그와 VID·도메인으로 분양한 블로그를 지원합니다.",
+    "thumbnail": "upgletyle.png",
+    "min_catalog": 5,
+    "upgrade_from": {
+      "ff35f09e9a5f0e8aab72504b18365ea4a2ebdf6670173f8673e6fb8e7bd6c86c": "0.1.4"
+    },
+    "releases": [
+      {
+        "version": "0.1.5",
+        "revision": "8189997b9bfa883a9159e261b02adb87ea4c13a3",
+        "snapshot": true,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "UPGLE 원본 0.1.4에서 분기한 xe 브랜치의 0.1.5입니다. 가상사이트 관리가 반영된 코어 master에서 설치한 뒤 관리자 화면에서 모듈 업데이트를 실행하세요.",
+        "size": 5471141,
+        "sha256": "5fa8e2508bc595dd21789a181131e84064d05b6dcb4a9ad7a61067ed6d9fee3d",
+        "tree": "f1b6e09d94f88648d4109f84296166fa3e9c376c1f5ea285b04a1b24839c7d19"
+      }
+    ]
+  },
+  {
+    "id": "cafexe",
+    "type": "layout",
+    "title": "카페XE 기본 레이아웃 (cafeXE)",
+    "author": "XpressEngine",
+    "repo": "YJSoft/xe-cafe-dependencies",
+    "source_path": "layouts/cafeXE",
+    "license": "LGPL-2.1-or-later",
+    "description": "카페 회원, 메뉴, 활동 현황을 한 화면에 배치하는 레이아웃입니다. 기존 카페가 사용하는 cafeXE 설치 경로를 유지합니다.",
+    "thumbnail": "cafexe.png",
+    "min_catalog": 5,
+    "requires": [
+      "login_info_skin_cafe_official",
+      "site_info",
+      "navigator",
+      "member_group",
+      "rank_count",
+      "logged_members"
+    ],
+    "upgrade_from": {
+      "b709f7ad9321ff1851a8d992381c50dd897759df04cb6eccff5ccd494daa408b": "1.7.0"
+    },
+    "releases": [
+      {
+        "version": "1.7.0",
+        "revision": "666a966e13bcccc3ea2e2965ea6afe1ef3394ff4",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "카페XE 확장 1.0.0에서 이 구성요소와 원본 라이선스 및 저작권 고지를 분리했습니다.",
+        "size": 56558,
+        "sha256": "45b70623851677fbda19c23708a31d25a5aaf5ffc3b14d54f50bd985f60148f1",
+        "tree": "445102306f16eae2062b8618c8f7b0d6c2e8e868784d374830f5fb5ef080b7e4"
+      }
+    ]
+  },
+  {
+    "id": "xe_cafe",
+    "type": "layout",
+    "title": "카페XE 레이아웃 (xe_cafe)",
+    "author": "XpressEngine",
+    "repo": "YJSoft/xe-cafe-dependencies",
+    "source_path": "layouts/xe_cafe",
+    "license": "LGPL-2.1-or-later",
+    "description": "로그인, 카페 메뉴, 회원과 글 순위를 함께 보여 주는 카페 레이아웃입니다.",
+    "thumbnail": "xe_cafe.png",
+    "min_catalog": 5,
+    "requires": [
+      "login_info_skin_cafe_official",
+      "site_info",
+      "navigator",
+      "member_group",
+      "rank_count",
+      "logged_members"
+    ],
+    "upgrade_from": {
+      "5d0c1273463e6ddaa744799493f5be64bc06d05d8d90b3636df64127596bbbb0": "1.7.0"
+    },
+    "releases": [
+      {
+        "version": "1.7.0",
+        "revision": "666a966e13bcccc3ea2e2965ea6afe1ef3394ff4",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "카페XE 확장 1.0.0에서 이 구성요소와 원본 라이선스 및 저작권 고지를 분리했습니다.",
+        "size": 31605,
+        "sha256": "47a8bb971fed02100a29e992ae370dc4fffde0c7c10de8cb25ad815eaeef5c44",
+        "tree": "52b2cce88fe33f87042b5ce064670e00707eb6aeae5141c80be43b93ba291719"
+      }
+    ]
+  },
+  {
+    "id": "xe_cafe_site",
+    "type": "layout",
+    "title": "카페XE 개별 카페 레이아웃",
+    "author": "NHN",
+    "repo": "YJSoft/xe-cafe-dependencies",
+    "source_path": "layouts/xe_cafe_site",
+    "license": "LGPL-2.1-or-later",
+    "description": "분양한 카페에 메뉴와 카페 현황, 로그인 및 언어 선택을 표시합니다.",
+    "thumbnail": "xe_cafe_site.png",
+    "min_catalog": 5,
+    "requires": [
+      "login_info_skin_cafe_site",
+      "language_select_skin_cafe_site",
+      "site_info",
+      "navigator",
+      "member_group",
+      "rank_count",
+      "logged_members"
+    ],
+    "upgrade_from": {
+      "0fb812688039870ad1e13e8bdf2b80b2d8e218f19f2e43a66a1232735ce5a9c7": "1.7.0"
+    },
+    "releases": [
+      {
+        "version": "1.7.0",
+        "revision": "666a966e13bcccc3ea2e2965ea6afe1ef3394ff4",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "카페XE 확장 1.0.0에서 이 구성요소와 원본 라이선스 및 저작권 고지를 분리했습니다.",
+        "size": 41843,
+        "sha256": "9c2df82c687ce787ff3a9663de4aa4e0c67ba1fb76ebc9dbed06b07608009f2d",
+        "tree": "d7469a2560c336f8c2bf95496cc1c75c6c9f8bcbf20578fe95e0f29a4d51cb5a"
+      }
+    ]
+  },
+  {
+    "id": "xe_cafe_hub",
+    "type": "layout",
+    "title": "카페XE 허브 레이아웃",
+    "author": "NHN",
+    "repo": "YJSoft/xe-cafe-dependencies",
+    "source_path": "layouts/xe_cafe_hub",
+    "license": "LGPL-2.1-or-later",
+    "description": "여러 카페의 입구가 되는 허브에 로그인 영역과 언어 선택을 배치합니다.",
+    "thumbnail": "xe_cafe_hub.png",
+    "min_catalog": 5,
+    "requires": [
+      "login_info_skin_cafe_official",
+      "language_select_skin_xe_cafe_language"
+    ],
+    "upgrade_from": {
+      "1576d1e52033651c268b3ae85c7aec68f5ffe5c130bdad1ad345e8e8fc2f58a9": "1.7.0",
+      "228f40e01bc592f3def7d0db941917d87e46106dde9c5cd9cb69e2d4d7512e82": "1.7.0"
+    },
+    "releases": [
+      {
+        "version": "1.7.0",
+        "revision": "666a966e13bcccc3ea2e2965ea6afe1ef3394ff4",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "카페XE 확장 1.0.0에서 이 구성요소와 원본 라이선스 및 저작권 고지를 분리했습니다.",
+        "size": 62969,
+        "sha256": "375ce735beab042f6e03c0902d9808f7900eb44f653cc665bac42c203c3dfc39",
+        "tree": "0df60462f1200449142e83be63bb027fd401693fe1eb54238123974a9f686a59"
+      }
+    ]
+  },
+  {
+    "id": "logged_members",
+    "type": "widget",
+    "title": "카페XE 로그인 회원 위젯",
+    "author": "zero",
+    "repo": "YJSoft/xe-cafe-dependencies",
+    "source_path": "widgets/logged_members",
+    "license": "LGPL-2.1-or-later",
+    "description": "현재 로그인한 회원 목록을 표시합니다.",
+    "thumbnail": "logged_members.png",
+    "min_catalog": 5,
+    "upgrade_from": {
+      "ebe648caa12709b66319ae93a40a0b187e69b2e1fc15685d328a134cb8ad0b2f": "0.1"
+    },
+    "releases": [
+      {
+        "version": "0.1",
+        "revision": "666a966e13bcccc3ea2e2965ea6afe1ef3394ff4",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "카페XE 확장 1.0.0에서 이 구성요소와 원본 라이선스 및 저작권 고지를 분리했습니다.",
+        "size": 14314,
+        "sha256": "023e6dcc0ff9b5f67775403b071813997d1dfb2ae65d8745e984527629ce77c5",
+        "tree": "a0c0879e8847be15999170ba7235c10e2f9884ce0f59ac41412f0a980495dca5"
+      }
+    ]
+  },
+  {
+    "id": "member_group",
+    "type": "widget",
+    "title": "카페XE 그룹 회원 위젯",
+    "author": "zero",
+    "repo": "YJSoft/xe-cafe-dependencies",
+    "source_path": "widgets/member_group",
+    "license": "LGPL-2.1-or-later",
+    "description": "지정한 회원 그룹의 구성원을 표시합니다.",
+    "thumbnail": "member_group.png",
+    "min_catalog": 5,
+    "upgrade_from": {
+      "f5da8c8f5101415624f60a96fd5ce8460696ee8247926c4b2d59adfea2f8b986": "0.1"
+    },
+    "releases": [
+      {
+        "version": "0.1",
+        "revision": "666a966e13bcccc3ea2e2965ea6afe1ef3394ff4",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "카페XE 확장 1.0.0에서 이 구성요소와 원본 라이선스 및 저작권 고지를 분리했습니다.",
+        "size": 15713,
+        "sha256": "794d621bff68ef4e4336360d28ae2f0a1ab558e28692b13ee4cca7646a9e040e",
+        "tree": "ccec69e9e75a853409d20f077f4ce5d91912b2876bee760433a5dfedbfd925bd"
+      }
+    ]
+  },
+  {
+    "id": "navigator",
+    "type": "widget",
+    "title": "카페XE 메뉴 위젯",
+    "author": "zero",
+    "repo": "YJSoft/xe-cafe-dependencies",
+    "source_path": "widgets/navigator",
+    "license": "LGPL-2.1-or-later",
+    "description": "카페 메뉴를 가로, 세로 또는 트리 형태로 표시합니다.",
+    "thumbnail": "navigator.png",
+    "min_catalog": 5,
+    "upgrade_from": {
+      "445d6a69af6cf1197cc7f092933d50a52b0f6ac2e5f476b94c28acef72213020": "1.7.0"
+    },
+    "releases": [
+      {
+        "version": "1.7.0",
+        "revision": "666a966e13bcccc3ea2e2965ea6afe1ef3394ff4",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "카페XE 확장 1.0.0에서 이 구성요소와 원본 라이선스 및 저작권 고지를 분리했습니다.",
+        "size": 77765,
+        "sha256": "2304916a85675d27f3d003dc1a8b0607f4709a6d6f31062ec9e097ccbd849524",
+        "tree": "679c1d625472250e8e04ca0bbfbc998b8bf383d020f867f232d1ec8160b044f9"
+      }
+    ]
+  },
+  {
+    "id": "site_info",
+    "type": "widget",
+    "title": "카페XE 가상사이트 현황 위젯",
+    "author": "zero",
+    "repo": "YJSoft/xe-cafe-dependencies",
+    "source_path": "widgets/site_info",
+    "license": "LGPL-2.1-or-later",
+    "description": "현재 가상사이트의 회원 수와 게시물 등 활동 현황을 표시합니다.",
+    "thumbnail": "site_info.png",
+    "min_catalog": 5,
+    "upgrade_from": {
+      "867d32b217d51f9e16de2044d29a24db7c8a1d4b0bdce48def791e6ca5f7846b": "1.7.0"
+    },
+    "releases": [
+      {
+        "version": "1.7.0",
+        "revision": "666a966e13bcccc3ea2e2965ea6afe1ef3394ff4",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "카페XE 확장 1.0.0에서 이 구성요소와 원본 라이선스 및 저작권 고지를 분리했습니다.",
+        "size": 17843,
+        "sha256": "b009d5a0d26e784c0b5d8266e31563303226d4a7f75f36c29ecec587e6de3453",
+        "tree": "8a74a2833fabe56876dde8e1f268c10d825cf95d1da4065dea218f1bc58db961"
+      }
+    ]
+  },
+  {
+    "id": "rank_count",
+    "type": "widget",
+    "title": "카페XE 글·댓글 순위 위젯",
+    "author": "Simulz",
+    "repo": "YJSoft/xe-cafe-dependencies",
+    "source_path": "widgets/rank_count",
+    "license": "LGPL-2.1-or-later",
+    "description": "글 또는 댓글을 많이 작성한 회원의 순위를 표시합니다.",
+    "thumbnail": "rank_count.png",
+    "min_catalog": 5,
+    "upgrade_from": {
+      "5b254ef7a5cf8075711e6d24ac552a7dba7f8ce9ddcc74a8e2e72e66f813da6a": "1.5"
+    },
+    "releases": [
+      {
+        "version": "1.5",
+        "revision": "666a966e13bcccc3ea2e2965ea6afe1ef3394ff4",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "카페XE 확장 1.0.0에서 이 구성요소와 원본 라이선스 및 저작권 고지를 분리했습니다.",
+        "size": 23238,
+        "sha256": "104c4aeaf7e05f24a43b7c653ff28a0f7622a28b775ff47bedc32ff739c002f8",
+        "tree": "e734c0dca043fcc5d9241881e7adc69cacff6cdceeb886541ea11703e19937f2"
+      }
+    ]
+  },
+  {
+    "id": "login_info_skin_cafe_site",
+    "type": "widget_skin",
+    "title": "카페XE 개별 카페 로그인 스킨",
+    "author": "zero",
+    "repo": "YJSoft/xe-cafe-dependencies",
+    "source_path": "widgets/login_info/skins/cafe_site",
+    "license": "LGPL-2.1-or-later",
+    "description": "XE 로그인 정보 위젯을 개별 카페 레이아웃에 맞춰 표시합니다.",
+    "thumbnail": "login_info_skin_cafe_site.png",
+    "min_catalog": 5,
+    "upgrade_from": {
+      "4a31bf5d9fded00c5690e299d07b5c35fcebf1dce5798bbe56a6a710fd1feca4": "1.7.0"
+    },
+    "releases": [
+      {
+        "version": "1.7.0",
+        "revision": "666a966e13bcccc3ea2e2965ea6afe1ef3394ff4",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "카페XE 확장 1.0.0에서 이 구성요소와 원본 라이선스 및 저작권 고지를 분리했습니다.",
+        "size": 16416,
+        "sha256": "b6ad9ef11673b92b8108f7f643a223ce566ed4552414bc9f3385546e125be346",
+        "tree": "98837e1e796b84eec421a3bdf1cd75d6f5d91d3646cf3ac78658df0708fd4d66"
+      }
+    ]
+  },
+  {
+    "id": "login_info_skin_cafe_official",
+    "type": "widget_skin",
+    "title": "카페XE 기본 로그인 스킨",
+    "author": "NHN",
+    "repo": "YJSoft/xe-cafe-dependencies",
+    "source_path": "widgets/login_info/skins/cafe_official",
+    "license": "LGPL-2.1-or-later",
+    "description": "XE 로그인 정보 위젯을 카페 기본 레이아웃과 허브에서 사용합니다.",
+    "thumbnail": "login_info_skin_cafe_official.png",
+    "min_catalog": 5,
+    "upgrade_from": {
+      "70ab6d3964363e3da72be6a375f01631d992220fd8fd7fd7717214981373500e": "1.7.0"
+    },
+    "releases": [
+      {
+        "version": "1.7.0",
+        "revision": "666a966e13bcccc3ea2e2965ea6afe1ef3394ff4",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "카페XE 확장 1.0.0에서 이 구성요소와 원본 라이선스 및 저작권 고지를 분리했습니다.",
+        "size": 17461,
+        "sha256": "3a637200c6242b2bec54fb6d3de1af28f038e2468045746b5a9e3263b829c071",
+        "tree": "d2c5f90219960ab5ab6bceee9c385bbed7ba71eba1c36c276a0a8e069f91719b"
+      }
+    ]
+  },
+  {
+    "id": "language_select_skin_cafe_site",
+    "type": "widget_skin",
+    "title": "카페XE 개별 카페 언어 선택 스킨",
+    "author": "NHN",
+    "repo": "YJSoft/xe-cafe-dependencies",
+    "source_path": "widgets/language_select/skins/cafe_site",
+    "license": "LGPL-2.1-or-later",
+    "description": "XE 언어 선택 위젯을 개별 카페 레이아웃에 맞춰 표시합니다.",
+    "thumbnail": "language_select_skin_cafe_site.png",
+    "min_catalog": 5,
+    "upgrade_from": {
+      "c90223c713b4721fa176a05bd7f92c2ed9e73561face960acb3972415f0a4031": "1.7.0"
+    },
+    "releases": [
+      {
+        "version": "1.7.0",
+        "revision": "666a966e13bcccc3ea2e2965ea6afe1ef3394ff4",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "카페XE 확장 1.0.0에서 이 구성요소와 원본 라이선스 및 저작권 고지를 분리했습니다.",
+        "size": 11380,
+        "sha256": "8213e69b19a6818cb2bd8b137e934bfb7b68fb96172512f5407eaffa96245a62",
+        "tree": "dadc841aa2e62eb480d72ed3f386b7ff04c90883392de38b80dc5d419340e95b"
+      }
+    ]
+  },
+  {
+    "id": "language_select_skin_xe_cafe_language",
+    "type": "widget_skin",
+    "title": "카페XE 허브 언어 선택 스킨",
+    "author": "NHN",
+    "repo": "YJSoft/xe-cafe-dependencies",
+    "source_path": "widgets/language_select/skins/xe_cafe_language",
+    "license": "LGPL-2.1-or-later",
+    "description": "카페 허브에서 사이트 표시 언어를 선택할 수 있습니다.",
+    "thumbnail": "language_select_skin_xe_cafe_language.png",
+    "min_catalog": 5,
+    "upgrade_from": {
+      "27df13ad7cffc179d422580f85f71b0c7bc359786661c6e379a9dd69a2bfd6f6": "1.7.0"
+    },
+    "releases": [
+      {
+        "version": "1.7.0",
+        "revision": "666a966e13bcccc3ea2e2965ea6afe1ef3394ff4",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "카페XE 확장 1.0.0에서 이 구성요소와 원본 라이선스 및 저작권 고지를 분리했습니다.",
+        "size": 12305,
+        "sha256": "a412913e80bd70b3c725dd23acf62b84da1b8ec8beee94c2475bf6b5803638fd",
+        "tree": "64a2854969b1e6a04d95be73d1ba22966b025136b7b1de8b881336c85ab2ea9a"
+      }
+    ]
   }
 ]

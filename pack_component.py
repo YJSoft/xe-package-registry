@@ -19,7 +19,7 @@ def pack(package, release, checkout):
     component = install_path(package)
     require(package['source_path'] == component, 'expected a split component')
     notices = subprocess.check_output(['git', '-C', checkout, 'ls-tree', '--name-only',
-                                       release['revision'], 'LICENSE', 'NOTICE'], text=True).splitlines()
+                                       release['revision'], 'LICENSE', 'NOTICE', 'COPYRIGHT'], text=True).splitlines()
     data = subprocess.check_output(['git', '-C', checkout, 'archive', '--format=tar',
                                     release['revision'], component, *notices])
     entries = {}
