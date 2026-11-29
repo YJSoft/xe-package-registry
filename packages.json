@@ -1537,6 +1537,18 @@
         "size": 5471141,
         "sha256": "5fa8e2508bc595dd21789a181131e84064d05b6dcb4a9ad7a61067ed6d9fee3d",
         "tree": "f1b6e09d94f88648d4109f84296166fa3e9c376c1f5ea285b04a1b24839c7d19"
+      },
+      {
+        "version": "0.1.6",
+        "revision": "54a9863af77bf38fa021c94e8a3fd65562f0ba95",
+        "snapshot": true,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "설치·업데이트 시 .htaccess를 수정하지 않습니다. 관리·글쓰기 바로가기는 짧은 주소 없이도 열리며, 기존 날짜형 글 주소는 XE 문서번호 주소를 사용합니다. DB 업데이트와 파일 저장 실패 시 오류를 표시합니다.",
+        "size": 5471258,
+        "sha256": "889ba5117b7af577ceb1b4277294edd0204d38b23fbf10e3e84b05b1d033366b",
+        "tree": "761e732558a7a088a6ed96bd414bdcf20b9753cca4ab3a15ab6413f7441eaa78"
       }
     ],
     "requires": [
