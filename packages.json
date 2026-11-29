@@ -665,6 +665,18 @@
         "size": 28765,
         "sha256": "553339f7219247920b2a374d921c1071e1fe58e640b29614f2a3760a8e6bdfa0",
         "tree": "0fadce69922385bd0e323f47afd606a062c1324f50da0bf695e517a6a5ba97c1"
+      },
+      {
+        "version": "1.0.1",
+        "revision": "4f83826d2a9548dd3aed3560f6118a54f60fbec4",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "목록의 공지·비밀글 표시와 작성자 표시 설정을 바로잡았습니다.",
+        "size": 28800,
+        "sha256": "c2b0cae612a27efd04c1441605cc1a56100b110435d56ab54807282fbf4543dc",
+        "tree": "bcde23da6bf9868398ac0b132489d2efbb575ad9cebb5e1a345f0814721eb048"
       }
     ]
   },
@@ -774,6 +786,18 @@
         "size": 28445,
         "sha256": "c04a302c6412049eac99a3258257fb45a1e5e04de50bde20e3c42fa07f457806",
         "tree": "af3ba3844712c4ffa577cfeb1f2ed822bb177209b9180b16af7383f0a905cff4"
+      },
+      {
+        "version": "1.0.1",
+        "revision": "855dae758cd10562768cd93af1e152cb3d99e75f",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "목록의 공지·비밀글 표시와 작성자 표시 설정을 바로잡았습니다. 목록에 본문 열이 없어도 공개된 대표 글의 요약을 불러옵니다.",
+        "size": 28579,
+        "sha256": "372fa16f551927bd0b675ae2ef97080a49e1835a9b1c1a9b6e206e699461de82",
+        "tree": "201461f5ba93007662e18c1a984e1a1a66373b8e494199b19c2b1ff4f516ae11"
       }
     ]
   },
@@ -883,6 +907,18 @@
         "size": 28827,
         "sha256": "766dd0b6cc2b237ed2dd3a94dd759f251bef0005053deac273b2f29c4f718111",
         "tree": "0825259bb8718036db226831ff287d9334bedccd991b15837f74682512b0f49f"
+      },
+      {
+        "version": "1.0.1",
+        "revision": "336ed71cc95feea56b6e59b8d9f067af2ab5c4f6",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "목록의 공지·비밀글 표시와 작성자 표시 설정을 바로잡았습니다.",
+        "size": 28955,
+        "sha256": "21ea37531b313e1a1d752754beca440e7db7d40441773d6f913953bb1126f83c",
+        "tree": "93e87712e50379b7d1987bcf7436f35bb88b2b1cc21f7d8540f627ff4300f0dc"
       }
     ]
   },
@@ -992,6 +1028,18 @@
         "size": 28889,
         "sha256": "5b202edf3ac93198a5070783b11cc65551e000156ccfb54a5043221e29a0e241",
         "tree": "10958d5d65e9cf3c9c6d255bb20f8ae5bf2a7fcb2f1dedc9a6e60c411002c815"
+      },
+      {
+        "version": "1.0.1",
+        "revision": "54e7f3be84258f7401d187a32ab13ecbcc5df827",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "목록의 공지·비밀글 표시와 작성자 표시 설정을 바로잡았습니다. 목록에 본문 열이 없어도 공개된 대표 글의 요약을 불러옵니다.",
+        "size": 29019,
+        "sha256": "7aa26ccdd938bcd8088bdd166d9865ee0ba9cdc5d55432c5c9048d1574351cce",
+        "tree": "fd1db996072e2b9ea823657f25f4b0ffdabeb34f0e5a9e9a900e088056e0ff73"
       }
     ]
   },
@@ -1101,6 +1149,18 @@
         "size": 28908,
         "sha256": "7182d2bf25d12c259766a7e2658f0920615b2b063915bec1335a6bdb9cc994d4",
         "tree": "f7ff69d14de4c15ee9563b64e9d1bfa4db4b74c4b140194caf5b3577f56f896a"
+      },
+      {
+        "version": "1.0.1",
+        "revision": "235aa3365447f130a6b314f1ed95a4b508c98e76",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "목록의 공지·비밀글 표시와 작성자 표시 설정을 바로잡았습니다. 목록에 본문 열이 없어도 공개된 대표 글의 요약을 불러옵니다.",
+        "size": 29041,
+        "sha256": "26443547da5934ef63e6d27118fdc54cc57848168a7f143db41b6f0b57860df3",
+        "tree": "ccc556e20fa244c0205551ed8dafc51cb59b76a1d653dfc36255aaa29d898921"
       }
     ]
   },
