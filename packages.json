@@ -610,5 +610,550 @@
         "notes": "TinyMCE 8 8.11.0 번들을 포함합니다. XE v1 템플릿과 첨부파일·임시저장 기능에 맞춘 첫 XE 포팅본입니다."
       }
     ]
+  },
+  {
+    "id": "helpdesk",
+    "type": "layout",
+    "title": "Helpdesk 레이아웃",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-helpdesk",
+    "source_path": "layouts/helpdesk",
+    "license": "GPL-2.0-or-later",
+    "description": "분류와 검색을 갖춘 기술 지원 게시판. 색인에서 질문과 공지를 찾을 수 있습니다. XE 1.12용 반응형 PC 레이아웃입니다.",
+    "thumbnail": "helpdesk.png",
+    "upgrade_from": {},
+    "requires": [
+      "board_skin_helpdesk",
+      "member_skin_helpdesk",
+      "communication_skin_helpdesk"
+    ],
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "9b21419cbe7ae6dcd46f1cec53f228ae063fd428",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포. XE Blade 템플릿을 사용합니다. 별도 모바일 뷰를 사용 중이면 PC 반응형 화면 적용 설정을 확인하세요.",
+        "size": 13707,
+        "sha256": "02a61a3e21dedb163ca5aaf99b983483697f51c8b496f21cabd7621ad74f1b0a",
+        "tree": "99329a4135680ac41cc652bb74059456586db7ad498b3077bee7e55fbb8a03df"
+      }
+    ]
+  },
+  {
+    "id": "board_skin_helpdesk",
+    "type": "module_skin",
+    "title": "Helpdesk 게시판 스킨",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-helpdesk",
+    "source_path": "modules/board/skins/helpdesk",
+    "license": "GPL-2.0-or-later",
+    "description": "분류와 검색을 갖춘 기술 지원 게시판. 색인에서 질문과 공지를 찾을 수 있습니다. XE 1.12용 반응형 PC 게시판 스킨입니다.",
+    "thumbnail": "board_skin_helpdesk.png",
+    "upgrade_from": {},
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "9b21419cbe7ae6dcd46f1cec53f228ae063fd428",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포. XE Blade 템플릿을 사용합니다. 별도 모바일 뷰를 사용 중이면 PC 반응형 화면 적용 설정을 확인하세요.",
+        "size": 28765,
+        "sha256": "553339f7219247920b2a374d921c1071e1fe58e640b29614f2a3760a8e6bdfa0",
+        "tree": "0fadce69922385bd0e323f47afd606a062c1324f50da0bf695e517a6a5ba97c1"
+      }
+    ]
+  },
+  {
+    "id": "member_skin_helpdesk",
+    "type": "module_skin",
+    "title": "Helpdesk 회원 스킨",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-helpdesk",
+    "source_path": "modules/member/skins/helpdesk",
+    "license": "GPL-2.0-or-later",
+    "description": "가입, 메일 인증, 로그인, 계정 설정, 작성 글과 스크랩을 다룹니다. XE 1.12용 반응형 PC 회원 스킨입니다.",
+    "thumbnail": "member_skin_helpdesk.png",
+    "upgrade_from": {},
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "9b21419cbe7ae6dcd46f1cec53f228ae063fd428",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포. XE Blade 템플릿을 사용합니다. 별도 모바일 뷰를 사용 중이면 PC 반응형 화면 적용 설정을 확인하세요.",
+        "size": 39536,
+        "sha256": "eb523c6e05fb1839f0d066283e693a444424c057452f124cef1640d720434905",
+        "tree": "5a2465fe4722d35272422a9b7a76c986f962433ecadd5ffdc31a144eb1f60c89"
+      }
+    ]
+  },
+  {
+    "id": "communication_skin_helpdesk",
+    "type": "module_skin",
+    "title": "Helpdesk 커뮤니케이션 스킨",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-helpdesk",
+    "source_path": "modules/communication/skins/helpdesk",
+    "license": "GPL-2.0-or-later",
+    "description": "받은 쪽지와 보낸 쪽지, 답장, 친구와 그룹 관리 화면을 제공합니다. XE 1.12용 반응형 PC 커뮤니케이션 스킨입니다.",
+    "thumbnail": "communication_skin_helpdesk.png",
+    "upgrade_from": {},
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "9b21419cbe7ae6dcd46f1cec53f228ae063fd428",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포. XE Blade 템플릿을 사용합니다. 별도 모바일 뷰를 사용 중이면 PC 반응형 화면 적용 설정을 확인하세요.",
+        "size": 25329,
+        "sha256": "04a78773e2aba6809ff6357021d80599529389aec35de22b54b1c6e19f7b9d58",
+        "tree": "b6dce023e714263b4506b4c89232cfb2d8e8c459570fe0fd4fafdeaeedc71d1c"
+      }
+    ]
+  },
+  {
+    "id": "pressroom",
+    "type": "layout",
+    "title": "Pressroom 레이아웃",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-pressroom",
+    "source_path": "layouts/pressroom",
+    "license": "GPL-2.0-or-later",
+    "description": "대표 기사와 최신 단신을 나란히 배치하는 신문형 지면입니다. XE 1.12용 반응형 PC 레이아웃입니다.",
+    "thumbnail": "pressroom.png",
+    "upgrade_from": {},
+    "requires": [
+      "board_skin_pressroom",
+      "member_skin_pressroom",
+      "communication_skin_pressroom"
+    ],
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "7297ad80142eb5448e92bdb04a0ac5ce11f6df0b",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포. XE Blade 템플릿을 사용합니다. 별도 모바일 뷰를 사용 중이면 PC 반응형 화면 적용 설정을 확인하세요.",
+        "size": 13581,
+        "sha256": "532a5efcb1351bffd81c922ceff74336ccb4c372c66798e05c6791eadcd14bb2",
+        "tree": "82a0d08681248c200e06d221dc620d4a2bbc03fae6b31f5ab9a3bab2c0d0ac20"
+      }
+    ]
+  },
+  {
+    "id": "board_skin_pressroom",
+    "type": "module_skin",
+    "title": "Pressroom 게시판 스킨",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-pressroom",
+    "source_path": "modules/board/skins/pressroom",
+    "license": "GPL-2.0-or-later",
+    "description": "대표 기사와 최신 단신을 나란히 배치하는 신문형 지면입니다. XE 1.12용 반응형 PC 게시판 스킨입니다.",
+    "thumbnail": "board_skin_pressroom.png",
+    "upgrade_from": {},
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "7297ad80142eb5448e92bdb04a0ac5ce11f6df0b",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포. XE Blade 템플릿을 사용합니다. 별도 모바일 뷰를 사용 중이면 PC 반응형 화면 적용 설정을 확인하세요.",
+        "size": 28445,
+        "sha256": "c04a302c6412049eac99a3258257fb45a1e5e04de50bde20e3c42fa07f457806",
+        "tree": "af3ba3844712c4ffa577cfeb1f2ed822bb177209b9180b16af7383f0a905cff4"
+      }
+    ]
+  },
+  {
+    "id": "member_skin_pressroom",
+    "type": "module_skin",
+    "title": "Pressroom 회원 스킨",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-pressroom",
+    "source_path": "modules/member/skins/pressroom",
+    "license": "GPL-2.0-or-later",
+    "description": "가입, 메일 인증, 로그인, 계정 설정, 작성 글과 스크랩을 다룹니다. XE 1.12용 반응형 PC 회원 스킨입니다.",
+    "thumbnail": "member_skin_pressroom.png",
+    "upgrade_from": {},
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "7297ad80142eb5448e92bdb04a0ac5ce11f6df0b",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포. XE Blade 템플릿을 사용합니다. 별도 모바일 뷰를 사용 중이면 PC 반응형 화면 적용 설정을 확인하세요.",
+        "size": 39495,
+        "sha256": "0845bc0f8ad70ee8828210a3503fd4e2a168c60cc36b3aa539f99b9797e508f8",
+        "tree": "0caf8cf0a2428353f64b4bcb25f873d314a58b30de391a250467e3c781d8ff7e"
+      }
+    ]
+  },
+  {
+    "id": "communication_skin_pressroom",
+    "type": "module_skin",
+    "title": "Pressroom 커뮤니케이션 스킨",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-pressroom",
+    "source_path": "modules/communication/skins/pressroom",
+    "license": "GPL-2.0-or-later",
+    "description": "받은 쪽지와 보낸 쪽지, 답장, 친구와 그룹 관리 화면을 제공합니다. XE 1.12용 반응형 PC 커뮤니케이션 스킨입니다.",
+    "thumbnail": "communication_skin_pressroom.png",
+    "upgrade_from": {},
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "7297ad80142eb5448e92bdb04a0ac5ce11f6df0b",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포. XE Blade 템플릿을 사용합니다. 별도 모바일 뷰를 사용 중이면 PC 반응형 화면 적용 설정을 확인하세요.",
+        "size": 25247,
+        "sha256": "de9cf82541e1b06761601369975fa2646316f696d76feadbf64e0148a296e7ad",
+        "tree": "dac9c43d85d5fb0464209a6de2808818a33faf84805285f0b2b79f56de28ea87"
+      }
+    ]
+  },
+  {
+    "id": "contact_sheet",
+    "type": "layout",
+    "title": "Contact Sheet 레이아웃",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-contact-sheet",
+    "source_path": "layouts/contact_sheet",
+    "license": "GPL-2.0-or-later",
+    "description": "게시물 사진, 작품 캡션, 밀착인화식 목록으로 구성한 사진 모임 테마입니다. XE 1.12용 반응형 PC 레이아웃입니다.",
+    "thumbnail": "contact_sheet.png",
+    "upgrade_from": {},
+    "requires": [
+      "board_skin_contact_sheet",
+      "member_skin_contact_sheet",
+      "communication_skin_contact_sheet"
+    ],
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "d67f38d8dc4e0a9ae9a5170d67386198834b93d7",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포. XE Blade 템플릿을 사용합니다. 별도 모바일 뷰를 사용 중이면 PC 반응형 화면 적용 설정을 확인하세요.",
+        "size": 13752,
+        "sha256": "5163946d991fb69c248c226c2bd75c4cc14cb4dec9708351dd418b9900cd1f1e",
+        "tree": "6920aa44094b754c7771e0b54f119d5c01386df4ea9ff1cedf271f5da1b11da0"
+      }
+    ]
+  },
+  {
+    "id": "board_skin_contact_sheet",
+    "type": "module_skin",
+    "title": "Contact Sheet 게시판 스킨",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-contact-sheet",
+    "source_path": "modules/board/skins/contact_sheet",
+    "license": "GPL-2.0-or-later",
+    "description": "게시물 사진, 작품 캡션, 밀착인화식 목록으로 구성한 사진 모임 테마입니다. XE 1.12용 반응형 PC 게시판 스킨입니다.",
+    "thumbnail": "board_skin_contact_sheet.png",
+    "upgrade_from": {},
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "d67f38d8dc4e0a9ae9a5170d67386198834b93d7",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포. XE Blade 템플릿을 사용합니다. 별도 모바일 뷰를 사용 중이면 PC 반응형 화면 적용 설정을 확인하세요.",
+        "size": 28827,
+        "sha256": "766dd0b6cc2b237ed2dd3a94dd759f251bef0005053deac273b2f29c4f718111",
+        "tree": "0825259bb8718036db226831ff287d9334bedccd991b15837f74682512b0f49f"
+      }
+    ]
+  },
+  {
+    "id": "member_skin_contact_sheet",
+    "type": "module_skin",
+    "title": "Contact Sheet 회원 스킨",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-contact-sheet",
+    "source_path": "modules/member/skins/contact_sheet",
+    "license": "GPL-2.0-or-later",
+    "description": "가입, 메일 인증, 로그인, 계정 설정, 작성 글과 스크랩을 다룹니다. XE 1.12용 반응형 PC 회원 스킨입니다.",
+    "thumbnail": "member_skin_contact_sheet.png",
+    "upgrade_from": {},
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "d67f38d8dc4e0a9ae9a5170d67386198834b93d7",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포. XE Blade 템플릿을 사용합니다. 별도 모바일 뷰를 사용 중이면 PC 반응형 화면 적용 설정을 확인하세요.",
+        "size": 40106,
+        "sha256": "afb82f6cd2b21176cd3ae706cc995f0ed16ceb07e531c2f840e4d6c0e9c49fac",
+        "tree": "626ef57b0929b6e0801e91cf1e07114bf82f1ed7b55dae06c46c76131e665d06"
+      }
+    ]
+  },
+  {
+    "id": "communication_skin_contact_sheet",
+    "type": "module_skin",
+    "title": "Contact Sheet 커뮤니케이션 스킨",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-contact-sheet",
+    "source_path": "modules/communication/skins/contact_sheet",
+    "license": "GPL-2.0-or-later",
+    "description": "받은 쪽지와 보낸 쪽지, 답장, 친구와 그룹 관리 화면을 제공합니다. XE 1.12용 반응형 PC 커뮤니케이션 스킨입니다.",
+    "thumbnail": "communication_skin_contact_sheet.png",
+    "upgrade_from": {},
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "d67f38d8dc4e0a9ae9a5170d67386198834b93d7",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포. XE Blade 템플릿을 사용합니다. 별도 모바일 뷰를 사용 중이면 PC 반응형 화면 적용 설정을 확인하세요.",
+        "size": 25600,
+        "sha256": "bed462d7f1c4e95b886d530c22dc47939e188e71385052110583a8f66375bdac",
+        "tree": "02ddf2fe7d37941e5d62480c4c86f346fd0f236d0e29196a07cef53cc858b3bb"
+      }
+    ]
+  },
+  {
+    "id": "village_green",
+    "type": "layout",
+    "title": "Village Green 레이아웃",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-village-green",
+    "source_path": "layouts/village_green",
+    "license": "GPL-2.0-or-later",
+    "description": "운영 공지와 최근 대화를 함께 읽는 동네 모임 게시판입니다. XE 1.12용 반응형 PC 레이아웃입니다.",
+    "thumbnail": "village_green.png",
+    "upgrade_from": {},
+    "requires": [
+      "board_skin_village_green",
+      "member_skin_village_green",
+      "communication_skin_village_green"
+    ],
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "2d9df8f647b5d658ca1873fa0f983dad08741b2e",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포. XE Blade 템플릿을 사용합니다. 별도 모바일 뷰를 사용 중이면 PC 반응형 화면 적용 설정을 확인하세요.",
+        "size": 13829,
+        "sha256": "99a4fc4a38b95d29fc09af86a725d480e1617e6a7e2ae7b49883b8614747645e",
+        "tree": "178f0b449ff943a137463ccb22554f195f3a99cb26a35aa445c55a067bd9948d"
+      }
+    ]
+  },
+  {
+    "id": "board_skin_village_green",
+    "type": "module_skin",
+    "title": "Village Green 게시판 스킨",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-village-green",
+    "source_path": "modules/board/skins/village_green",
+    "license": "GPL-2.0-or-later",
+    "description": "운영 공지와 최근 대화를 함께 읽는 동네 모임 게시판입니다. XE 1.12용 반응형 PC 게시판 스킨입니다.",
+    "thumbnail": "board_skin_village_green.png",
+    "upgrade_from": {},
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "2d9df8f647b5d658ca1873fa0f983dad08741b2e",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포. XE Blade 템플릿을 사용합니다. 별도 모바일 뷰를 사용 중이면 PC 반응형 화면 적용 설정을 확인하세요.",
+        "size": 28889,
+        "sha256": "5b202edf3ac93198a5070783b11cc65551e000156ccfb54a5043221e29a0e241",
+        "tree": "10958d5d65e9cf3c9c6d255bb20f8ae5bf2a7fcb2f1dedc9a6e60c411002c815"
+      }
+    ]
+  },
+  {
+    "id": "member_skin_village_green",
+    "type": "module_skin",
+    "title": "Village Green 회원 스킨",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-village-green",
+    "source_path": "modules/member/skins/village_green",
+    "license": "GPL-2.0-or-later",
+    "description": "가입, 메일 인증, 로그인, 계정 설정, 작성 글과 스크랩을 다룹니다. XE 1.12용 반응형 PC 회원 스킨입니다.",
+    "thumbnail": "member_skin_village_green.png",
+    "upgrade_from": {},
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "2d9df8f647b5d658ca1873fa0f983dad08741b2e",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포. XE Blade 템플릿을 사용합니다. 별도 모바일 뷰를 사용 중이면 PC 반응형 화면 적용 설정을 확인하세요.",
+        "size": 40176,
+        "sha256": "7eeae6b1950a5b0c61a2439e4704eb4fa279966ba975365b945e8177d62d8352",
+        "tree": "ba9737d8f40178a4b14c4bfba0193a6c04ef3acdf2686c94bca72d4f78c27eac"
+      }
+    ]
+  },
+  {
+    "id": "communication_skin_village_green",
+    "type": "module_skin",
+    "title": "Village Green 커뮤니케이션 스킨",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-village-green",
+    "source_path": "modules/communication/skins/village_green",
+    "license": "GPL-2.0-or-later",
+    "description": "받은 쪽지와 보낸 쪽지, 답장, 친구와 그룹 관리 화면을 제공합니다. XE 1.12용 반응형 PC 커뮤니케이션 스킨입니다.",
+    "thumbnail": "communication_skin_village_green.png",
+    "upgrade_from": {},
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "2d9df8f647b5d658ca1873fa0f983dad08741b2e",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포. XE Blade 템플릿을 사용합니다. 별도 모바일 뷰를 사용 중이면 PC 반응형 화면 적용 설정을 확인하세요.",
+        "size": 25681,
+        "sha256": "cc6bae203d43ea185dd0c8901fe812f410f90babb49ac765d70495cda44195ef",
+        "tree": "56b310ffb32bea35634a899a58a170f0dabc8f2febf8f3ddb72759a1162db7cc"
+      }
+    ]
+  },
+  {
+    "id": "reading_room",
+    "type": "layout",
+    "title": "Reading Room 레이아웃",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-reading-room",
+    "source_path": "layouts/reading_room",
+    "license": "GPL-2.0-or-later",
+    "description": "차례에서 글을 골라 좁은 본문 열에서 읽는 독서 모임 테마입니다. XE 1.12용 반응형 PC 레이아웃입니다.",
+    "thumbnail": "reading_room.png",
+    "upgrade_from": {},
+    "requires": [
+      "board_skin_reading_room",
+      "member_skin_reading_room",
+      "communication_skin_reading_room"
+    ],
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "ab5312e166ea3fdc7aa98bd454ba590a42cd0957",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포. XE Blade 템플릿을 사용합니다. 별도 모바일 뷰를 사용 중이면 PC 반응형 화면 적용 설정을 확인하세요.",
+        "size": 13669,
+        "sha256": "cf7dae3e05d353f14494028dbc21bfe1e86d6a799844528b82558c8f68184af6",
+        "tree": "182f3be019c346043f4bc737da273783733e4476115611ec794d65230f88e374"
+      }
+    ]
+  },
+  {
+    "id": "board_skin_reading_room",
+    "type": "module_skin",
+    "title": "Reading Room 게시판 스킨",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-reading-room",
+    "source_path": "modules/board/skins/reading_room",
+    "license": "GPL-2.0-or-later",
+    "description": "차례에서 글을 골라 좁은 본문 열에서 읽는 독서 모임 테마입니다. XE 1.12용 반응형 PC 게시판 스킨입니다.",
+    "thumbnail": "board_skin_reading_room.png",
+    "upgrade_from": {},
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "ab5312e166ea3fdc7aa98bd454ba590a42cd0957",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포. XE Blade 템플릿을 사용합니다. 별도 모바일 뷰를 사용 중이면 PC 반응형 화면 적용 설정을 확인하세요.",
+        "size": 28908,
+        "sha256": "7182d2bf25d12c259766a7e2658f0920615b2b063915bec1335a6bdb9cc994d4",
+        "tree": "f7ff69d14de4c15ee9563b64e9d1bfa4db4b74c4b140194caf5b3577f56f896a"
+      }
+    ]
+  },
+  {
+    "id": "member_skin_reading_room",
+    "type": "module_skin",
+    "title": "Reading Room 회원 스킨",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-reading-room",
+    "source_path": "modules/member/skins/reading_room",
+    "license": "GPL-2.0-or-later",
+    "description": "가입, 메일 인증, 로그인, 계정 설정, 작성 글과 스크랩을 다룹니다. XE 1.12용 반응형 PC 회원 스킨입니다.",
+    "thumbnail": "member_skin_reading_room.png",
+    "upgrade_from": {},
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "ab5312e166ea3fdc7aa98bd454ba590a42cd0957",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포. XE Blade 템플릿을 사용합니다. 별도 모바일 뷰를 사용 중이면 PC 반응형 화면 적용 설정을 확인하세요.",
+        "size": 39952,
+        "sha256": "c007a1ec2009305c6936139084d3541ccde597a0b62558f528581e826a4b6d55",
+        "tree": "a39450e671d8c5680c0ac262f6cb93966d9d03d34d1a6b730cca82b71db5b93f"
+      }
+    ]
+  },
+  {
+    "id": "communication_skin_reading_room",
+    "type": "module_skin",
+    "title": "Reading Room 커뮤니케이션 스킨",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-reading-room",
+    "source_path": "modules/communication/skins/reading_room",
+    "license": "GPL-2.0-or-later",
+    "description": "받은 쪽지와 보낸 쪽지, 답장, 친구와 그룹 관리 화면을 제공합니다. XE 1.12용 반응형 PC 커뮤니케이션 스킨입니다.",
+    "thumbnail": "communication_skin_reading_room.png",
+    "upgrade_from": {},
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "ab5312e166ea3fdc7aa98bd454ba590a42cd0957",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포. XE Blade 템플릿을 사용합니다. 별도 모바일 뷰를 사용 중이면 PC 반응형 화면 적용 설정을 확인하세요.",
+        "size": 25494,
+        "sha256": "1eda6e98c6b24a4d04b743f99d57abd911d8c6afce4d54027af9a3d744708913",
+        "tree": "5b7a35f26aeb43f37eaa0f316fb57d51c33ca42b65ce29b631444325a628730a"
+      }
+    ]
   }
 ]
