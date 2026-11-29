@@ -32,4 +32,6 @@ XE 계정 OAuth 로그인은 Composer 2.8.8로 원본 커밋의 `composer.lock`�
 
 카페XE와 업글타일 XE판은 가상사이트 관리와 `v1/index-v5.json`을 지원하는 XE 코어 master에서 설치할 수 있습니다. 카페XE를 선택하면 레이아웃 4종, 위젯 5종, 로그인·언어 선택 위젯 스킨 4종을 함께 설치합니다. 기존 확장 1.0.0 ZIP으로 설치한 원본 파일도 인식합니다. [카페XE 확장 1.0.0](https://github.com/YJSoft/xe-cafe-dependencies/tree/v1.0.0)
 
+업글타일에는 기본 스킨에서 쓰는 게시글 분류·태그 목록 위젯을 연결했습니다. 업글타일을 이미 설치한 사이트에서도 쉬운설치 상세 화면에서 의존 자료를 추가할 수 있습니다. [업글타일용 XE 위젯 1.0.0](https://github.com/YJSoft/xe-upgletyle-dependencies/tree/v1.0.0)
+
 자료의 `min_catalog`에는 설치에 필요한 최소 목록 버전을 지정할 수 있습니다. 새 설치 경로와 의존 자료를 모두 지원하는 클라이언트에 해당 자료를 게시합니다.

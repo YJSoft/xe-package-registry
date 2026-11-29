@@ -1519,7 +1519,7 @@
     "author": "UPGLE · XE-Textyle 기반 · XE 패치 YJSoft",
     "repo": "YJSoft/upgletyle",
     "license": "GPL-2.0 (XE-Textyle 기반 코드 LGPL-2.1-or-later)",
-    "description": "XE 사이트에서 블로그를 개설하고 글과 스킨을 관리합니다. 로컬 블로그와 VID·도메인으로 분양한 블로그를 지원합니다.",
+    "description": "XE 사이트에서 블로그를 개설하고 글과 스킨을 관리합니다. 로컬 블로그와 VID·도메인으로 분양한 블로그를 지원합니다. 기본 스킨에 필요한 게시글 분류·태그 목록 위젯이 함께 설치됩니다.",
     "thumbnail": "upgletyle.png",
     "min_catalog": 5,
     "upgrade_from": {
@@ -1538,6 +1538,10 @@
         "sha256": "5fa8e2508bc595dd21789a181131e84064d05b6dcb4a9ad7a61067ed6d9fee3d",
         "tree": "f1b6e09d94f88648d4109f84296166fa3e9c376c1f5ea285b04a1b24839c7d19"
       }
+    ],
+    "requires": [
+      "category",
+      "tag_list"
     ]
   },
   {
@@ -1944,6 +1948,64 @@
         "size": 12305,
         "sha256": "a412913e80bd70b3c725dd23acf62b84da1b8ec8beee94c2475bf6b5803638fd",
         "tree": "64a2854969b1e6a04d95be73d1ba22966b025136b7b1de8b881336c85ab2ea9a"
+      }
+    ]
+  },
+  {
+    "id": "category",
+    "type": "widget",
+    "title": "게시글 분류 위젯",
+    "author": "zero (제로) · XE 패치 YJSoft",
+    "repo": "YJSoft/xe-upgletyle-dependencies",
+    "source_path": "widgets/category",
+    "license": "LGPL-2.1-or-later",
+    "description": "업글타일이나 게시판에서 현재 사이트 모듈의 게시글 분류를 트리로 표시합니다.",
+    "thumbnail": "category.png",
+    "min_catalog": 5,
+    "upgrade_from": {
+      "a2dfbe76c42ded5c049117c6c62275e21c3e3240b67a33317e84d2c9fd903f7e": "0.1"
+    },
+    "releases": [
+      {
+        "version": "0.1.1",
+        "revision": "de7c69751766ba947a3aa2f749ae7d345eaa700f",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "PHP 8에서 위젯 설정과 빈 분류를 처리하고, 가상사이트별 MID와 사이트 번호로 대상 모듈을 구분합니다.",
+        "size": 22465,
+        "sha256": "077817027a8f1924c81dad8bd646276973ce743f16ca15694826c44bc0d6c4da",
+        "tree": "75a03a6a07b5135fceebb1452c6f1bb6217cbbffd897a347611cb4ddf122908e"
+      }
+    ]
+  },
+  {
+    "id": "tag_list",
+    "type": "widget",
+    "title": "태그 목록 위젯",
+    "author": "zero (제로) · XE 패치 YJSoft",
+    "repo": "YJSoft/xe-upgletyle-dependencies",
+    "source_path": "widgets/tag_list",
+    "license": "LGPL-2.1-or-later",
+    "description": "현재 사이트의 공개 글에 달린 태그를 사용 횟수에 따라 네 단계로 나누어 표시합니다.",
+    "thumbnail": "tag_list.png",
+    "min_catalog": 5,
+    "upgrade_from": {
+      "ebea31dc4bdfb2ade9a8b51896b4ec311a8107142f8d3ab4cc331a3ccdcbdc61": "0.1"
+    },
+    "releases": [
+      {
+        "version": "0.1.1",
+        "revision": "de7c69751766ba947a3aa2f749ae7d345eaa700f",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "PHP 8에서 빈 태그 목록을 처리하고, 현재 사이트에서 방문자가 열람할 수 있는 모듈의 공개 글만 집계합니다.",
+        "size": 17633,
+        "sha256": "7eddf49e793d718046da9b9725b1a0c7e9077607e35116d7865c0b99deb9e991",
+        "tree": "d870ee8572083a82362e2e02911d7bbbaea3d1b8f585f19d25436b8ac9b45914"
       }
     ]
   }
