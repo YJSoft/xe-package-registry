@@ -1,6 +1,6 @@
 # XE 쉬운설치 비공식 자료실
 
-XE 비공식 패치의 쉬운설치 모듈에서 읽는 공개 자료실입니다. 자료 목록과 상세 정보, 배포 ZIP은 [GitHub Pages](https://yjsoft.github.io/xe-package-registry/)에서 제공합니다.
+XE 비공식 패치의 쉬운설치 모듈에서 읽는 공개 자료실입니다. 자료 목록과 상세 정보, 배포 ZIP은 [GitHub Pages](https://dl.xnaru.c01.kr/)에서 제공합니다.
 
 [자료 등록 신청](https://github.com/YJSoft/xe-package-registry/issues/new?template=register-package.yml)은 자료별로 받습니다. 함께 설치해야 하는 자료가 있으면 신청서에 해당 이슈 번호를 적어 주세요. 관리자는 연결된 신규 자료를 하나의 PR에 담고, 각 이슈에 해당하는 자료 ID를 `requires`에 반영합니다.
 
