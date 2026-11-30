@@ -2047,7 +2047,9 @@
     "requires": [
       "upgletyle"
     ],
-    "upgrade_from": {},
+    "upgrade_from": {
+      "a5d3f0d3729758cb818bb114acb59894530df0016de17960e1bc5c3d53a94250": "1.0.0"
+    },
     "releases": [
       {
         "version": "1.0.0",
@@ -2060,6 +2062,18 @@
         "size": 26686,
         "sha256": "f8ad625acd9c79726ac6333e40b815739db8dc27044ba55d51fe96215d33e9ff",
         "tree": "a5d3f0d3729758cb818bb114acb59894530df0016de17960e1bc5c3d53a94250"
+      },
+      {
+        "version": "1.0.1",
+        "revision": "0d78cdd0be76bb4785026e3697cb51b7cb803bdc",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "좁은 화면에서 날짜 칸의 일자와 월, 요일이 한데 모이도록 고쳤습니다.",
+        "size": 26692,
+        "sha256": "c2a62b7033f054def30778075765a61a849c95171c148d0e840063b83524a30c",
+        "tree": "fef17730f7fe4cb200548d5c91d79c08340fdeb461d032e354d3dcd9bb9741e2"
       }
     ]
   },
