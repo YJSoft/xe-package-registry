@@ -1521,6 +1521,18 @@
         "size": 546374,
         "sha256": "4cf17c03bcac4d5b64c18fc3973a68068ce7069929577be6f21efee2b2d0bbaf",
         "tree": "16c72962aac7290deaebe3b5c93d2b3bdbe9648bc4706d9f91ce4128bb105323"
+      },
+      {
+        "version": "1.7.0.4",
+        "revision": "508fd3e9db7863e0bc2b19bc10ab04bcdf80c97a",
+        "snapshot": true,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "PHP 8에서 카페 관리 화면의 레이아웃 옵션, 회원 검색, 빈 통합검색 결과와 모바일 메뉴를 수정했습니다. 회원 목록과 모바일 스킨 설정에는 Xnaru 코어 master의 회원·스킨 수정도 함께 적용해 주세요.",
+        "size": 546618,
+        "sha256": "2294a954097b6e275fe3c91a7b53e0c8ac7ebfa31d1c00520ff64906f5dabff1",
+        "tree": "b0730f355f552007d10d15fce4be42ddfb619a578ed51713bc6a7b9781613069"
       }
     ]
   },
@@ -1810,6 +1822,18 @@
         "size": 77765,
         "sha256": "2304916a85675d27f3d003dc1a8b0607f4709a6d6f31062ec9e097ccbd849524",
         "tree": "679c1d625472250e8e04ca0bbfbc998b8bf383d020f867f232d1ec8160b044f9"
+      },
+      {
+        "version": "1.7.1",
+        "revision": "2b414a263036610cf7ccbc3256f9bdc98806740a",
+        "snapshot": true,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "하위 메뉴만 표시할 때 상위 항목이 없어 PHP 8에서 위젯이 중단되던 문제를 수정했습니다.",
+        "size": 77773,
+        "sha256": "5752533b76f8bacd68d0382cd453512e498bbba0e9ef5bfc93a15b3daa3ea8fd",
+        "tree": "3705bead12ac39696d0cb94fa6241c733f1aeb63d266c727af1f5ce34b10b318"
       }
     ]
   },
