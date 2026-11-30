@@ -1549,6 +1549,18 @@
         "size": 5471258,
         "sha256": "889ba5117b7af577ceb1b4277294edd0204d38b23fbf10e3e84b05b1d033366b",
         "tree": "761e732558a7a088a6ed96bd414bdcf20b9753cca4ab3a15ab6413f7441eaa78"
+      },
+      {
+        "version": "0.1.7",
+        "revision": "47573e11bbddf64cecb647abdc95e2bf1d5156d5",
+        "snapshot": true,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "단락편집기와 글감 모듈을 선택 사항으로 변경했습니다. 설치된 편집기를 사용하고 글감 모듈이 있을 때만 글감보관함을 표시합니다. 관리 폼의 요청 토큰과 글 저장·발행 시 편집기 번호 처리도 수정했습니다.",
+        "size": 5471676,
+        "sha256": "39aa0d613920567f5264ac9bd36602b00712370a7456220c73bacd9034d26f0c",
+        "tree": "3b054914d49c71daec05877470ae9fb7a75eef8be4a5fc9ec57825f504084c0e"
       }
     ],
     "requires": [
