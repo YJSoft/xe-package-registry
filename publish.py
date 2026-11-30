@@ -228,9 +228,9 @@ def build(output, key, baseline):
                 break
             for name in missing:
                 del catalog[name]
-    for filename in ('catalog.css', 'logo-light.png', 'logo-dark.png', 'favicon-light.png'):
+    for filename in ('catalog.css', 'logo-light.png', 'logo-dark.png', 'favicon-light.png', 'favicon-dark.png'):
         atomic_write(output / 'assets' / filename, (SITE / filename).read_bytes())
-    atomic_write(output / 'index.html', render(packages, by_id))
+    atomic_write(output / 'index.html', render(packages, by_id, CATALOG_SCHEMA))
     if key:
         now = int(time.time())
         public = subprocess.check_output(['openssl','pkey','-in',key,'-pubout'])

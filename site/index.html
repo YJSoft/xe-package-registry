@@ -3,9 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>쉬운설치 비공식 자료실 | XE Patches</title>
-  <meta name="description" content="XE 쉬운설치 비공식 자료실에서 XE1용 모듈, 레이아웃, 스킨의 버전과 필수 자료를 확인하고 ZIP 파일을 내려받으세요.">
+  <title>엑스나루 공식 자료실</title>
+  <meta name="description" content="엑스나루 쉬운설치용 모듈, 레이아웃, 스킨, 위젯과 애드온의 버전과 의존성을 확인하고 ZIP 파일을 내려받으세요.">
+  <link rel="canonical" href="https://dl.xnaru.c01.kr/">
   <link rel="icon" href="assets/favicon-light.png" type="image/png">
+  <link rel="icon" href="assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: dark)">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&amp;family=IBM+Plex+Sans+KR:wght@400;500;600&amp;family=JetBrains+Mono&amp;display=swap">
@@ -14,33 +16,36 @@
 <body>
   <a class="skip" href="#catalogue">자료 목록 바로가기</a>
   <header><div class="frame top">
-    <a class="brand" href="https://xe-patches.c01.kr/"><img src="assets/logo-light.png" width="186" height="32" alt="XE Patches"></a>
+    <a class="brand" href="https://xnaru.c01.kr/" aria-label="엑스나루 공식 사이트"><img src="https://xnaru.c01.kr/files/attach/images/129/xn-logo-light.png" width="682" height="189" alt="Xnaru"></a>
     <nav aria-label="사이트 메뉴">
-      <a href="https://xe-patches.c01.kr/">소개</a>
-      <a href="https://xe-patches.c01.kr/notice">공지사항</a>
+      <a href="https://xnaru.c01.kr/">공식 사이트</a>
+      <a href="https://xnaru.c01.kr/notice">공지사항</a>
       <a href="https://github.com/YJSoft/xe-core/releases">릴리스</a>
-      <a href="./" aria-current="page">비공식 자료실</a>
+      <a href="./" aria-current="page">자료실</a>
     </nav>
   </div></header>
   <main id="catalogue">
     <div class="mast"><div class="frame mast-inner">
       <div class="intro">
-        <h1>XE 쉬운설치 비공식 자료실</h1>
-        <p>XE1에 설치할 자료를 찾아 버전과 라이선스를 확인하고 ZIP 파일을 내려받으세요.</p>
+        <h1>엑스나루 공식 자료실</h1>
+        <p>필요한 확장 자료를 찾아 엑스나루 쉬운설치로 설치하거나 ZIP으로 내려받으세요.</p>
       </div>
+      <a class="submit-link" href="https://github.com/YJSoft/xe-package-registry/issues/new?template=register-package.yml">자료 등록 신청 <span aria-hidden="true">↗</span></a>
+    </div></div>
+    <div class="frame catalogue">
       <nav class="directory" aria-label="자료 유형 바로가기">
         <div class="directory-head"><strong>자료 유형</strong><span>전체 ${total}개</span></div>
         ${category_links}
       </nav>
-    </div></div>
-    <div class="frame catalogue">${sections}</div>
+      <div class="groups">${sections}</div>
+    </div>
   </main>
   <footer><div class="frame foot">
     <div>
-      <a class="brand" href="https://xe-patches.c01.kr/"><img src="assets/logo-dark.png" width="163" height="28" alt="XE Patches"></a>
+      <a class="brand" href="https://xnaru.c01.kr/" aria-label="엑스나루 공식 사이트"><img src="https://xnaru.c01.kr/files/attach/images/129/xn-logo-dark.png" width="682" height="189" alt="Xnaru"></a>
       <p>이 자료실은 (주)엑스이허브의 자료실과 무관합니다. <a href="https://xe1.xpressengine.com/download">XE1 공식 자료실</a></p>
     </div>
-    <nav aria-label="비공식 자료실 관련 링크"><a href="https://github.com/YJSoft/xe-package-registry">자료 등록 저장소</a><a href="v1/index-v3.json">서명된 자료 목록</a></nav>
+    <nav aria-label="자료실 관련 링크"><a href="https://github.com/YJSoft/xe-package-registry">자료 등록 저장소</a><a href="v1/index-v${schema}.json">서명된 자료 목록</a></nav>
   </div></footer>
 </body>
 </html>
