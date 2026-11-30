@@ -1509,6 +1509,18 @@
         "size": 546256,
         "sha256": "cbd1790dc968e3ed7db19dd3db174a99ccd582c535402c48fe037f40fbd6096f",
         "tree": "7e94fadd6e40f22da847ce13322beb1ba2bc8432da23d40bcea950df657cc164"
+      },
+      {
+        "version": "1.7.0.3",
+        "revision": "7dfcb3fcea3a7aaf11e1123540af53030a022ce1",
+        "snapshot": true,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "PHP 8에서 카페 오류 화면에 레이아웃을 적용할 때 발생하던 치명적 오류를 수정했습니다. 모바일 레이아웃도 초기화 단계에서 전달받은 모듈 정보에 적용합니다.",
+        "size": 546374,
+        "sha256": "4cf17c03bcac4d5b64c18fc3973a68068ce7069929577be6f21efee2b2d0bbaf",
+        "tree": "16c72962aac7290deaebe3b5c93d2b3bdbe9648bc4706d9f91ce4128bb105323"
       }
     ]
   },
