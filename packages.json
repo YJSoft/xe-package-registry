@@ -312,7 +312,8 @@
     "description": "GitHub 릴리스, 변경 내역, 다운로드를 첫 화면에 보여 주는 반응형 레이아웃입니다.",
     "thumbnail": "xe_patches.png",
     "upgrade_from": {
-      "ae2d4e05de16d0761a7a63e706a97c827ce537b363866d8939fe3d5bcf5bf26b": "1.0.0"
+      "ae2d4e05de16d0761a7a63e706a97c827ce537b363866d8939fe3d5bcf5bf26b": "1.0.0",
+      "f824b16220d8c3fba2dff861c9f09115db7b0ea63bd8392e2a5b01bb2f8d500d": "1.0.0"
     },
     "source_path": "layouts/xe_patches",
     "releases": [
@@ -327,6 +328,18 @@
         "size": 31165,
         "sha256": "db1a3c734195f17844d95a5ddf227a05498eb2088e36fa639d28432ba297805b",
         "tree": "f824b16220d8c3fba2dff861c9f09115db7b0ea63bd8392e2a5b01bb2f8d500d"
+      },
+      {
+        "version": "1.1.0",
+        "revision": "2da0f3caa7aa469788e98a558200e8d3edfb15da",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.11.0",
+        "withdrawn": false,
+        "notes": "메인 버전 기준을 정하면 그 이상의 릴리스를 메인 제품으로, 그보다 낮은 릴리스를 별도 영역으로 나눠 보여 줍니다. 메인 버전의 정식 릴리스가 없으면 개발 브랜치를 내려받게 합니다.",
+        "size": 32593,
+        "sha256": "2c4605db87d9b8a4a5930c96c054467ef9526299f1cface1dbecf0da8029e69b",
+        "tree": "d32d94bdc5581b640be5c93baa373666772f5d05aa492073acb274d0814c1ada"
       }
     ]
   },
@@ -340,7 +353,8 @@
     "description": "PC 레이아웃을 모바일 사이트에서도 사용할 수 있습니다.",
     "thumbnail": "xepatches_mobile.png",
     "upgrade_from": {
-      "3bea2906dbaa870702e34252612d1af91839f7b29399f4b08f5d02ab49bd18ec": "1.0.0"
+      "3bea2906dbaa870702e34252612d1af91839f7b29399f4b08f5d02ab49bd18ec": "1.0.0",
+      "4391fc3ffe1fbfc92b99481ae0372f7bd0ab8e21fc14273c9048ebea1ab64246": "1.0.0"
     },
     "source_path": "m.layouts/xe_patches",
     "requires": [
@@ -358,6 +372,18 @@
         "size": 11168,
         "sha256": "f107b52465770269eee7bdb0eacc8c252b49646b9dc8b76afd4e1cf4f66b65f9",
         "tree": "4391fc3ffe1fbfc92b99481ae0372f7bd0ab8e21fc14273c9048ebea1ab64246"
+      },
+      {
+        "version": "1.1.0",
+        "revision": "2da0f3caa7aa469788e98a558200e8d3edfb15da",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.11.0",
+        "withdrawn": false,
+        "notes": "PC 레이아웃 1.1.0의 새 설정(메인 버전 기준, 개발 브랜치, 이전 버전 영역 문구)을 모바일 설정에도 추가했습니다.",
+        "size": 11582,
+        "sha256": "6a2bf85380e28e96ce781f4f2b4bbb5a336f611dabf2fde5b19c8d76640a835f",
+        "tree": "28bde0958edfa204eb4fb84b174228db37bbcaa3362048632ab0bd60df3c766e"
       }
     ]
   },
