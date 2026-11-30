@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${title}</title>
+  <meta name="description" content="${description}">
+  <link rel="canonical" href="https://dl.xnaru.c01.kr/${route}">
+  <link rel="icon" href="${root}assets/favicon-light.png" type="image/png">
+  <link rel="icon" href="${root}assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: dark)">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&amp;family=IBM+Plex+Sans+KR:wght@400;500;600&amp;family=JetBrains+Mono&amp;display=swap">
+  <link rel="stylesheet" href="${root}assets/catalog.css">
+</head>
+<body>
+  <a class="skip" href="#content">본문 바로가기</a>
+  <header><div class="frame top">
+    <a class="brand" href="https://xnaru.c01.kr/" aria-label="엑스나루 공식 사이트"><img src="https://xnaru.c01.kr/files/attach/images/129/xn-logo-light.png" width="682" height="189" alt="Xnaru"></a>
+    <nav aria-label="사이트 메뉴">
+      <a href="https://xnaru.c01.kr/">공식 사이트</a>
+      <a href="https://xnaru.c01.kr/notice">공지사항</a>
+      <a href="https://github.com/YJSoft/xe-core/releases">릴리스</a>
+      <a href="${home}" aria-current="${current}">자료실</a>
+    </nav>
+  </div></header>
+  <main id="content">
+${content}
+  </main>
+  <footer><div class="frame foot">
+    <div>
+      <a class="brand" href="https://xnaru.c01.kr/" aria-label="엑스나루 공식 사이트"><img src="https://xnaru.c01.kr/files/attach/images/129/xn-logo-dark.png" width="682" height="189" alt="Xnaru"></a>
+      <p>이 자료실은 (주)엑스이허브의 자료실과 무관합니다. <a href="https://xe1.xpressengine.com/download">XE1 공식 자료실</a></p>
+    </div>
+    <nav aria-label="자료실 관련 링크"><a href="https://github.com/YJSoft/xe-package-registry">자료 등록 저장소</a><a href="${root}v1/index-v${schema}.json">서명된 자료 목록</a></nav>
+  </div></footer>
+</body>
+</html>

@@ -106,3 +106,64 @@ footer { background: var(--graphite); color: var(--on-dark); }
   .history .download { justify-content: flex-start; }
   .foot { align-items: flex-start; gap: .75rem; }
 }
+
+.thumb-link { flex: none; line-height: 0; border-radius: .4rem; }
+.package-intro { padding-block: 1.5rem clamp(2rem, 5vw, 3.75rem); }
+.breadcrumbs { display: flex; align-items: center; gap: .65rem; margin-bottom: 1.5rem; font-size: .88rem; }
+.breadcrumbs a { color: var(--secondary); }
+.breadcrumbs span { color: var(--muted); }
+.package-heading { display: flex; align-items: center; gap: clamp(1rem, 3vw, 2rem); }
+.package-heading .thumb { flex: none; width: clamp(5rem, 12vw, 8rem); }
+.package-heading h1 { font-size: clamp(2rem, 4.5vw, 3.75rem); }
+.package-heading p { max-width: 64ch; margin-top: .6rem; color: var(--secondary); }
+.package-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1.25rem; margin-top: 1.5rem; }
+.source-link, .doc-heading a { font-weight: 500; font-size: .9rem; }
+.package-body { display: grid; grid-template-columns: minmax(13rem, 18rem) minmax(0, 1fr); align-items: start; gap: clamp(2rem, 6vw, 5rem); padding-block: clamp(2rem, 5vw, 4rem) 5rem; }
+.install-info { padding: 1.15rem 1.25rem; border-top: 3px solid var(--cobalt); background: var(--paper); overflow-wrap: anywhere; }
+.install-info h2 { font-size: 1.35rem; }
+.install-info dl { margin: 1.2rem 0 0; }
+.install-info dt { margin-top: .95rem; font-size: .82rem; color: var(--muted); }
+.install-info dd { margin: .12rem 0 0; }
+.install-info dd small { display: block; color: var(--muted); font-size: .78rem; }
+.install-info code, .release-list h3 { font: .94rem/1.5 var(--mono); }
+.package-sections { min-width: 0; }
+.package-sections > section + section { margin-top: 2.5rem; }
+.package-sections > section > h2, .doc-heading { border-bottom: 2px solid var(--ink); padding-bottom: .7rem; }
+.package-sections h2 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); }
+.package-deps ul { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; list-style: none; padding: .8rem 0 0; }
+.package-deps a, .doc-heading a { display: inline-flex; align-items: center; min-height: 2.5rem; }
+.doc-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+.release-list { list-style: none; padding: 0; margin: 0; }
+.release-list li { padding-block: 1rem; border-bottom: 1px solid var(--rule); }
+.release-list p { margin-top: .35rem; color: var(--secondary); overflow-wrap: anywhere; white-space: pre-line; }
+.release-list .release-env { color: var(--muted); font-size: .86rem; }
+.release-list .download { margin-top: .5rem; }
+.markdown { padding-block: .25rem; line-height: 1.8; overflow-wrap: anywhere; }
+.markdown > * { margin-block: 1em; }
+.markdown :is(h3, h4, h5, h6) { margin-block: 1.5rem .6rem; scroll-margin-top: 1rem; }
+.markdown h3 { font-size: 1.4rem; }
+.markdown h4 { font-size: 1.15rem; }
+.markdown :is(h5, h6) { font-size: 1rem; }
+.markdown :is(ul, ol) { padding-inline-start: 1.5rem; }
+.markdown li + li { margin-top: .15rem; }
+.markdown img { max-width: 100%; height: auto; vertical-align: middle; }
+.markdown code { font: .88em/1.6 var(--mono); }
+.markdown :not(pre) > code { padding: .1em .3em; border-radius: .2rem; background: var(--wash); }
+.markdown pre, .markdown table { max-width: 100%; overflow-x: auto; }
+.markdown pre { padding: 1rem; border: 1px solid var(--rule); border-radius: .35rem; background: var(--paper); }
+.markdown table { display: block; border-collapse: collapse; }
+.markdown th, .markdown td { padding: .4rem .7rem; border: 1px solid var(--rule); }
+.markdown th { background: var(--paper); }
+.markdown blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid var(--rule); color: var(--secondary); }
+@media (max-width: 48rem) {
+  .package-body { grid-template-columns: minmax(0, 1fr); }
+  .install-info dl { display: grid; grid-template-columns: minmax(6rem, 35%) minmax(0, 1fr); gap: .55rem .8rem; }
+  .install-info dt, .install-info dd { margin: 0; }
+}
+@media (max-width: 32rem) {
+  .package-heading { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .75rem 1rem; }
+  .package-heading > div { display: contents; }
+  .package-heading > div:only-child h1, .package-heading p { grid-column: 1 / -1; }
+  .package-heading p { margin-top: 0; }
+  .package-heading .thumb { width: 4.25rem; }
+}

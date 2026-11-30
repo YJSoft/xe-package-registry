@@ -21,6 +21,10 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
+      - name: Install catalogue renderer
+        run: |
+          python3 -m pip install --require-hashes --target "$RUNNER_TEMP/catalogue-python" -r requirements.txt
+          echo "PYTHONPATH=$RUNNER_TEMP/catalogue-python" >> "$GITHUB_ENV"
       - name: Validate archives and published versions
         env:
           BASE_COMMIT: ${{ github.event.pull_request.base.sha || github.event.before }}
@@ -37,6 +41,10 @@ jobs:
     environment: github-pages
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Install catalogue renderer
+        run: |
+          python3 -m pip install --require-hashes --target "$RUNNER_TEMP/catalogue-python" -r requirements.txt
+          echo "PYTHONPATH=$RUNNER_TEMP/catalogue-python" >> "$GITHUB_ENV"
       - name: Build and sign
         env:
           REGISTRY_KEY: ${{ secrets.REGISTRY_SIGNING_KEY }}

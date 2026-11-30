@@ -1,0 +1,18 @@
+    <div class="mast"><div class="frame package-intro">
+      <nav aria-label="현재 위치" class="breadcrumbs"><a href="../../">자료실</a><span aria-hidden="true">/</span><a href="../../#group-${group}">${group_title}</a></nav>
+      <div class="package-heading">
+        ${thumbnail}<div><h1>${title}</h1>${summary}</div>
+      </div>
+      <div class="package-actions">${download}<a class="source-link" href="${source}">소스 보기 <span aria-hidden="true">↗</span></a></div>
+    </div></div>
+    <div class="frame package-body">
+      <aside class="install-info" aria-labelledby="install-heading">
+        <h2 id="install-heading">설치 정보</h2>
+        <dl>${facts}</dl>
+      </aside>
+      <div class="package-sections">
+        ${dependencies}
+        ${readme}
+        ${history}
+      </div>
+    </div>

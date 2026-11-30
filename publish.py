@@ -13,8 +13,6 @@ import time
 import xml.etree.ElementTree as ET
 from zipfile import ZipFile
 
-from catalogue import SITE, render
-
 HERE = Path(__file__).resolve().parent
 LIMIT = 32 * 1024 * 1024
 CATALOG_SCHEMA = 6
@@ -106,6 +104,7 @@ def verify_release(package, release, archive):
     require(len(archive) == release['size'] and digest(archive) == release['sha256'], 'ZIP digest or size mismatch')
     prefix = package.get('source_path', package['repo'].split('/')[1] + '-' + release['revision']) + '/'
     entries = {}
+    readme = None
     seen = set()
     size = 0
     with ZipFile(io.BytesIO(archive)) as z:
@@ -123,7 +122,13 @@ def verify_release(package, release, archive):
             size += item.file_size
             kind = stat.S_IFMT(item.external_attr >> 16)
             require(size <= LIMIT and item.file_size <= 8 * 1024 * 1024 and kind in (0, stat.S_IFDIR, stat.S_IFREG), 'invalid ZIP entry')
-            entries[path] = '-' if item.is_dir() else digest(z.read(item))
+            if item.is_dir():
+                entries[path] = '-'
+            else:
+                data = z.read(item)
+                entries[path] = digest(data)
+                if path.casefold() == 'readme.md':
+                    readme = (path, data)
         skin = package['type'] in SKIN_PARENTS
         descriptor = 'skin.xml' if skin else 'conf/info.xml'
         if package['type'] == 'editor_skin':
@@ -138,6 +143,7 @@ def verify_release(package, release, archive):
         require(info.findtext('version') == release['version'], 'module version mismatch')
     tree = b''.join((name + '\0' + entries[name] + '\n').encode() for name in sorted(entries))
     require(digest(tree) == release['tree'], 'installed tree digest mismatch')
+    return readme
 
 
 def atomic_write(path, data):
@@ -184,6 +190,8 @@ def validate_dependencies(packages):
 
 
 def build(output, key, baseline):
+    from catalogue import SITE, package_route, render, render_package
+
     packages = json.loads((HERE / 'packages.json').read_text())
     if baseline:
         check_history(json.loads(baseline.read_text()), packages)
@@ -195,6 +203,7 @@ def build(output, key, baseline):
         require(re.fullmatch(r'[a-z][a-z0-9_]{0,63}', name) and name not in catalogs[CATALOG_SCHEMA], 'invalid or duplicate module id')
         require(REPOSITORY.fullmatch(p['repo']), 'invalid repository')
         versions = set()
+        readme = None
         for r in p['releases']:
             if 'source_repo' in r:
                 require(p.get('source_path') and REPOSITORY.fullmatch(r['source_repo']), 'invalid component release repository')
@@ -205,7 +214,9 @@ def build(output, key, baseline):
             path = HERE / 'archives' / (r['sha256'] + '.zip')
             require(path.is_file() and path.stat().st_size == r['size'], 'approved ZIP missing')
             archive = path.read_bytes()
-            verify_release(p, r, archive)
+            release_readme = verify_release(p, r, archive)
+            if not r['withdrawn']:
+                readme = release_readme
             atomic_write(output / 'v1/files' / (r['sha256'] + '.zip'), archive)
         require(versions, 'empty release list')
         detail = serialized(p)
@@ -220,6 +231,7 @@ def build(output, key, baseline):
             image = (HERE / 'thumbnails' / filename).read_bytes()
             require(image.startswith(b'\x89PNG\r\n\x1a\n') and len(image) <= 512 * 1024, 'invalid PNG thumbnail')
             atomic_write(output / 'v1/thumbnails' / filename, image)
+        atomic_write(output / package_route(p) / 'index.html', render_package(p, by_id, CATALOG_SCHEMA, target, readme))
     # Older clients reject an entire index if any package uses an unknown destination.
     for catalog in catalogs.values():
         while True:
