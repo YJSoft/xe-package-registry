@@ -17,7 +17,7 @@ from catalogue import SITE, render
 
 HERE = Path(__file__).resolve().parent
 LIMIT = 32 * 1024 * 1024
-CATALOG_SCHEMA = 5
+CATALOG_SCHEMA = 6
 REPOSITORY = re.compile(r'[A-Za-z0-9_-]+/[A-Za-z0-9_-]+')
 ENTRYPOINTS = {'module': '{id}.class.php', 'widget': '{id}.class.php', 'addon': '{id}.addon.php', 'layout': 'layout.html', 'mobile_layout': 'layout.html'}
 RESERVED = {
@@ -31,13 +31,21 @@ RESERVED = {
 
 # Only nested component locations reviewed for this installer are accepted.
 SKIN_PARENTS = {
-    'module_skin': {'modules/board/skins', 'modules/member/skins', 'modules/communication/skins'},
-    'mobile_module_skin': {'modules/board/m.skins', 'modules/member/m.skins', 'modules/communication/m.skins'},
+    'module_skin': {'modules/board/skins', 'modules/member/skins', 'modules/communication/skins', 'modules/upgletyle/skins'},
+    'mobile_module_skin': {'modules/board/m.skins', 'modules/member/m.skins', 'modules/communication/m.skins', 'modules/upgletyle/m.skins'},
     'editor_style': {'modules/editor/styles'},
     'editor_skin': {'modules/editor/skins'},
     'widget_skin': {'widgets/content/skins', 'widgets/login_info/skins', 'widgets/language_select/skins'},
 }
 BUILTIN_SKINS = {'default', 'ckeditor_light', 'ckeditor_recommend', 'dreditor', 'xestyle', 'xestyleblack'}
+# Skins that ship inside a core module or an installed package; another package may not replace them.
+BUNDLED_SKINS = {
+    'modules/board/skins/xedition', 'modules/board/m.skins/simplegray',
+    'modules/editor/skins/ckeditor', 'modules/editor/skins/xpresseditor',
+    'modules/upgletyle/skins/darknoise', 'modules/upgletyle/skins/happyletter', 'modules/upgletyle/skins/simpleblack',
+    'modules/upgletyle/skins/simpleline', 'modules/upgletyle/skins/zen',
+    'modules/upgletyle/m.skins/default', 'modules/upgletyle/m.skins/simplegrey',
+}
 DIRECTORIES = {'module': 'modules', 'addon': 'addons', 'layout': 'layouts', 'mobile_layout': 'm.layouts', 'widget': 'widgets'}
 
 
@@ -49,9 +57,7 @@ def install_path(package):
             path = 'modules/editor/skins/' + name[len('editor_skin_'):]
         parent, _, folder = path.rpartition('/')
         require(parent in SKIN_PARENTS[kind] and re.fullmatch(r'[a-z][a-z0-9_]{0,63}', folder)
-                and folder not in BUILTIN_SKINS and path not in
-                ('modules/board/skins/xedition', 'modules/board/m.skins/simplegray',
-                 'modules/editor/skins/ckeditor', 'modules/editor/skins/xpresseditor'), 'invalid skin destination')
+                and folder not in BUILTIN_SKINS and path.lower() not in BUNDLED_SKINS, 'invalid skin destination')
         category = {'editor_style': 'style', 'mobile_module_skin': 'mskin'}.get(kind, 'skin')
         require(name == '_'.join([parent.split('/')[1], category, folder]), 'skin identity mismatch')
         return parent + '/' + folder
@@ -70,6 +76,8 @@ def first_catalog(package, path):
     minimum = package.get('min_catalog', 1)
     require(type(minimum) is int and 1 <= minimum <= CATALOG_SCHEMA, 'invalid minimum catalogue version')
     kind = package['type']
+    if path.startswith(('modules/upgletyle/skins/', 'modules/upgletyle/m.skins/')):
+        return max(minimum, 6)
     if path == 'layouts/cafeXE' or path.startswith(('widgets/login_info/skins/', 'widgets/language_select/skins/')):
         return max(minimum, 5)
     if kind == 'editor_skin':

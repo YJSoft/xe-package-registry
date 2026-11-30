@@ -2032,5 +2032,90 @@
         "tree": "d870ee8572083a82362e2e02911d7bbbaea3d1b8f585f19d25436b8ac9b45914"
       }
     ]
+  },
+  {
+    "id": "upgletyle_skin_daybook",
+    "type": "module_skin",
+    "title": "Daybook 업글타일 스킨",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-daybook",
+    "source_path": "modules/upgletyle/skins/daybook",
+    "license": "GPL-2.0-or-later",
+    "description": "글마다 쓴 날을 큰 숫자로 붙이는 일지형 블로그 스킨. 크림색 종이와 갈색 잉크로 긴 글을 읽기 좋게 했습니다. 업글타일 XE판용 반응형 스킨입니다.",
+    "thumbnail": "upgletyle_skin_daybook.png",
+    "min_catalog": 6,
+    "requires": [
+      "upgletyle"
+    ],
+    "upgrade_from": {},
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "f20e79ae12c41f069c44162d5733aa79323a0383",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포입니다. 요약 목록, 글, 방명록, 소개, 태그 화면과 옆 칸의 분류·최근 글·최근 댓글·태그를 갖췄습니다.",
+        "size": 26686,
+        "sha256": "f8ad625acd9c79726ac6333e40b815739db8dc27044ba55d51fe96215d33e9ff",
+        "tree": "a5d3f0d3729758cb818bb114acb59894530df0016de17960e1bc5c3d53a94250"
+      }
+    ]
+  },
+  {
+    "id": "board_skin_noticeboard",
+    "type": "module_skin",
+    "title": "Noticeboard 게시판 스킨",
+    "author": "YJSoft · 양식 XEHub(XEDITION)",
+    "repo": "YJSoft/xe-theme-noticeboard",
+    "source_path": "modules/board/skins/noticeboard",
+    "license": "GPL-2.0-or-later (양식 XEDITION LGPL-2.0)",
+    "description": "크라프트 보드 위의 복사지처럼 보이는 게시판 스킨. 공지는 형광 표시로 구분합니다. 다른 레이아웃에서도 쓸 수 있습니다.",
+    "thumbnail": "board_skin_noticeboard.png",
+    "upgrade_from": {},
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "42485303a11b4590524c59991da543781fee8358",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포입니다. 목록, 읽기, 댓글, 글쓰기, 삭제, 태그 화면을 갖췄습니다.",
+        "size": 26238,
+        "sha256": "487a36c67cb4f6a8c146080d931c5d931828fe72c19d10a98da862d719b5a95f",
+        "tree": "3e5f4d18a8960f735f92c1762f79e7a06a69cdaf8b0e99db4da88eb714062dbe"
+      }
+    ]
+  },
+  {
+    "id": "noticeboard",
+    "type": "layout",
+    "title": "Noticeboard 레이아웃",
+    "author": "YJSoft",
+    "repo": "YJSoft/xe-theme-noticeboard",
+    "source_path": "layouts/noticeboard",
+    "license": "GPL-2.0-or-later",
+    "description": "동네 모임과 카페에 어울리는 크라프트 보드 레이아웃. 첫 화면에 최신 공지를 전단처럼 붙입니다. 카페XE 개별 카페 레이아웃으로도 쓸 수 있습니다.",
+    "thumbnail": "noticeboard.png",
+    "requires": [
+      "board_skin_noticeboard"
+    ],
+    "upgrade_from": {},
+    "releases": [
+      {
+        "version": "1.0.0",
+        "revision": "42485303a11b4590524c59991da543781fee8358",
+        "snapshot": false,
+        "php": "5.3.0",
+        "core": "1.12.0-beta.1",
+        "withdrawn": false,
+        "notes": "첫 배포입니다. 사이트 메뉴, 한 줄 소개, 전단 게시판 설정을 지원하며 카페XE 카페에서는 글 수와 오늘 새 글, 문을 연 날을 보여 줍니다.",
+        "size": 17927,
+        "sha256": "22254dcd8ab41cdd3249a3f5da87d0a30c95b8d41abe07a7845ca09735fbea4c",
+        "tree": "16b0b8ac02e2cf06b5d2a57aac06a1ca4923a7e6eb188f129a109d084779f054"
+      }
+    ]
   }
 ]

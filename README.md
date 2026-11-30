@@ -35,3 +35,7 @@ XE 계정 OAuth 로그인은 Composer 2.8.8로 원본 커밋의 `composer.lock`�
 업글타일에는 기본 스킨에서 쓰는 게시글 분류·태그 목록 위젯을 연결했습니다. 업글타일을 이미 설치한 사이트에서도 쉬운설치 상세 화면에서 의존 자료를 추가할 수 있습니다. [업글타일용 XE 위젯 1.0.0](https://github.com/YJSoft/xe-upgletyle-dependencies/tree/v1.0.0)
 
 자료의 `min_catalog`에는 설치에 필요한 최소 목록 버전을 지정할 수 있습니다. 새 설치 경로와 의존 자료를 모두 지원하는 클라이언트에 해당 자료를 게시합니다.
+
+업글타일 스킨은 `v1/index-v6.json`에 게시하며 `modules/upgletyle/skins/`(모바일은 `modules/upgletyle/m.skins/`) 아래에 설치합니다. 업글타일에 동봉된 스킨 이름은 다른 자료가 쓸 수 없고, 업글타일 스킨은 업글타일을 함께 설치합니다. [Daybook](https://github.com/YJSoft/xe-theme-daybook)
+
+Noticeboard 레이아웃은 게시판 스킨과 함께 설치되며 카페XE의 개별 카페 레이아웃으로도 쓸 수 있습니다. 게시판 스킨의 양식은 XEDITION(LGPL 2.0)을 바탕으로 했습니다. [Noticeboard](https://github.com/YJSoft/xe-theme-noticeboard)
